@@ -1,0 +1,9 @@
+{
+  "adv.aste.integration.loaded.apple_enchant.title": "Apple Enchant",
+  "adv.aste.integration.loaded.apple_enchant.description": "Enchant golden apples and recover experience.",
+  "adv.aste.integration.apple_enchant.ritual.title": "Apple Enchanting",
+  "adv.aste.integration.apple_enchant.ritual.description": "Enchant a golden apple at an enchanting table.",
+  "item.aste.shattered_golden_apple": "Shattered Golden Apple",
+  "adv.aste.apple.take_xp_back.title": "Take XP Back",
+  "adv.aste.apple.take_xp_back.description": "Recover experience by processing an enchanted golden apple and collecting the output."
+}

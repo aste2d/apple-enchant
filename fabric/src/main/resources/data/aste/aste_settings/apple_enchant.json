@@ -1,0 +1,12 @@
+{
+  "project": "aste:loaded/apple_enchant",
+  "scope": "server",
+  "objective": "ae_ritual",
+  "icon": "minecraft:golden_apple",
+  "label": {
+    "en_us": "Apple Enchant",
+    "zh_cn": "金苹果附魔",
+    "zh_tw": "金蘋果附魔",
+    "ja_jp": "金のリンゴのエンチャント"
+  }
+}

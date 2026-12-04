@@ -10,7 +10,35 @@
 
 ---
 
-## Overview
+## New in 1.2 · Minecraft 26.3
+
+The Shattered Golden Apple has a new three-dimensional texture. Two red faces meet along the broken edge, with one small apple seed on each side and a copper-gold rind around the base. The server sends the signed head texture to vanilla clients.
+
+![A Shattered Golden Apple displayed between a lit blast furnace and an enchanting table in Minecraft](docs/images/shattered-golden-apple-bsl.jpg)
+
+*Minecraft Java Edition 26.3 with BSL v10.1.8. The apple shown was cooked in the blast furnace and enlarged on an item display for this screenshot.*
+
+### Enchant a golden apple
+
+Carry a golden apple in your inventory and crouch on an enchanting table. By default, the ritual takes **3 seconds** and spends **1,395 XP points** for one enchanted golden apple. There is no additional level cost. Server operators can change the XP cost, level cost and ritual speed in `/aste settings`.
+
+### Take XP Back
+
+Cook an enchanted golden apple and collect the output yourself to claim its XP. After completing **Apple Enchanting**, collecting XP this way unlocks **Take XP Back**. The advancement works with any configured output that awards XP.
+
+| Station | Default output | Cook time | XP returned |
+| --- | --- | ---: | ---: |
+| Furnace | Gold nugget | 30 seconds | 1,395 |
+| Smoker | Apple | 30 seconds | 1,395 |
+| Blast furnace | Shattered Golden Apple | 10 seconds | 395 |
+
+Operators can enable each station separately and change its output, cook time and XP. A custom output accepts a registered item ID.
+
+Install the **1.2 Fabric build** and **Fabric API** on the 26.3 server. Players can join with a vanilla client. The earlier datapack and multi-loader downloads are still available on [Modrinth](https://modrinth.com/datapack/apple-enchant/versions).
+
+---
+
+## Earlier datapack editions
 
 **Apple Enchant** allows you to craft Enchanted Golden Apples without breaking vanilla balance. By sacrificing your hard-earned experience levels, you can imbue standard Golden Apples with powerful magic.
 
@@ -18,7 +46,7 @@
 
 ---
 
-## How to Enchant
+### How to Enchant
 
 Transforming your golden apples requires magical mastery and raw experience:
 
@@ -36,14 +64,14 @@ Transforming your golden apples requires magical mastery and raw experience:
 
 ---
 
-## Disenchanting & Recovering XP
+### Disenchanting & Recovering XP
 
 Need your experience back? You can reverse the magical process:
 
 - **Cook** an Enchanted Golden Apple in a standard **Furnace** to recover the spent XP.
 - **Do NOT use a Campfire!** Campfires will cook the item without returning any experience.
 
-### The Shattered Golden Apple
+#### The Shattered Golden Apple
 
 When you successfully disenchant an apple in a furnace, you are left with a new, depleted item: the **Shattered Golden Apple**.
 

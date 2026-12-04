@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "apple_enchant",
+  "version": "1.2.0+26.3",
+  "name": "Apple Enchant",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "uk.aste.apple.AppleEnchant"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "fabricloader": ">=0.20.1",
+    "java": ">=25"
+  },
+  "mixins": [
+    "aste.apple.mixins.json"
+  ],
+  "authors": [
+    "aste"
+  ],
+  "license": "LicenseRef-All-Rights-Reserved",
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/apple-enchant",
+    "sources": "https://github.com/aste2d/apple-enchant"
+  },
+  "icon": "apple-enchant.png"
+}

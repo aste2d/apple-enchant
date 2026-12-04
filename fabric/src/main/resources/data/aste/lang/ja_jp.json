@@ -1,0 +1,9 @@
+{
+  "adv.aste.integration.loaded.apple_enchant.title": "Apple Enchant",
+  "adv.aste.integration.loaded.apple_enchant.description": "金のリンゴにエンチャントを施したり、加工して経験値を回収したりできます。",
+  "adv.aste.integration.apple_enchant.ritual.title": "リンゴに魔法を",
+  "adv.aste.integration.apple_enchant.ritual.description": "エンチャントテーブルで金のリンゴにエンチャントする。",
+  "item.aste.shattered_golden_apple": "砕けた金のリンゴ",
+  "adv.aste.apple.take_xp_back.title": "経験値を取り戻す",
+  "adv.aste.apple.take_xp_back.description": "エンチャントされた金のリンゴを加工し、完成品を取り出して経験値を回収する。"
+}
