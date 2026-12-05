@@ -10,13 +10,69 @@
 
 </div>
 
-## Contents
+Turn your experience into enchanted golden apples—or process an enchanted apple to get experience back. Here is how it works with the default settings.
 
-[Editions and installation](#editions-and-installation) · [Enchanting](#enchanting) · [Experience recovery](#experience-recovery) · [Shattered Golden Apple](#shattered-golden-apple) · [Settings](#settings) · [Advancements](#advancements) · [Migration](#migrating-datapack-items) · [Author’s note](#authors-note) · [License and links](#license-and-links)
+## Enchant a golden apple
 
-Apple Enchant lets you turn experience into enchanted golden apples, then recover experience by processing them. The gameplay values below describe **Fabric mod 1.3.0 for Minecraft 26.3**. Earlier datapack releases have different recipes; consult the release for your Minecraft version.
+1. Put a golden apple in your inventory.
+2. Stand on an enchanting table and hold sneak for **3 seconds**.
+3. Spend **1,395 XP** to turn it into an enchanted golden apple.
 
-## Editions and installation
+That is the experience needed to go from level 0 to level 30. Stopping early resets the ritual; keep sneaking to enchant more apples if you have enough XP.
+
+<div align="center">
+  <img src="https://cdn.modrinth.com/data/cached_images/cb49ed8c48e3f7be089ad9151ed6678e87cd07f0.jpeg" alt="Enchanting Golden Apple" width="48%">
+  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
+</div>
+
+## Take XP back
+
+Cook an enchanted golden apple, then **take the result out** to collect the experience.
+
+| Use | You get | Time | XP returned |
+| --- | --- | --- | --- |
+| Furnace | Gold nugget | 30 seconds | 1,395 |
+| Smoker | Apple | 30 seconds | 1,395 |
+| Blast furnace | Shattered Golden Apple | 10 seconds | 395 |
+
+## Shattered Golden Apple
+
+An apple with its magic spent, but a little protection left.
+
+- Eat it for **Resistance that gradually fades over 25 seconds**.
+- It also gives **Glowing and Invisibility for 5 seconds**.
+- It restores **2 hunger icons**, even when you are full, but does not heal you.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/shattered-golden-apple-furnace.png" alt="Shattered Golden Apple">
+</div>
+
+## Advancements
+
+Look for Apple Enchant in the golden-carrot advancement tab.
+
+**Apple Enchant → Apple Enchanting → Take XP Back**
+
+Enchant a golden apple to earn **Apple Enchanting**. Collect a cooked apple's result and experience to earn **Take XP Back**, whichever item it produces.
+
+## Author’s note
+
+I wanted enchanted golden apples to be renewable through something you earn during survival. Experience gives the enchanting ritual a cost, and using the enchanting table keeps the process connected to familiar vanilla mechanics.
+
+Recovering experience gives players another choice about how to use an enchanted apple. The Shattered Golden Apple is the depleted result: it offers temporary, fading protection instead of the original apple's healing effects.
+
+For a broader food-focused setup, I also recommend my [Food Balance](https://modrinth.com/datapack/food-balance) and [Mooshroom Energy](https://modrinth.com/datapack/energy) projects.
+
+— aste
+
+---
+
+<details>
+<summary>Installation, settings and technical details</summary>
+
+These details describe **Fabric mod 1.3.0 for Minecraft 26.3**. Older datapack releases can use different recipes; check the release for your Minecraft version. The gameplay above uses the current default settings, which server operators can change.
+
+### Editions and installation
 
 | | Mod edition | Datapack edition |
 | --- | --- | --- |
@@ -29,53 +85,7 @@ Download from [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). 
 
 The mod includes resource-pack support. Players who accept the pack see the custom apple; players who decline it see an enchanted glistering melon slice. Its gameplay remains the same.
 
-## Enchanting
-
-1. Keep a golden apple in your inventory.
-2. Stand on an enchanting table and sneak continuously.
-3. With the default settings, the ritual completes after **3 seconds** and consumes **1,395 XP points** and one golden apple.
-
-The result is one enchanted golden apple. Interrupting the ritual resets its progress. Staying in place can enchant further apples if you still have enough experience.
-
-1,395 XP is the amount needed to reach level 30 from level 0. The default cost is **XP points**, not a flat deduction of 30 levels. There is no additional level cost by default. Particles and sound indicate the ritual.
-
-<div align="center">
-  <img src="https://cdn.modrinth.com/data/cached_images/cb49ed8c48e3f7be089ad9151ed6678e87cd07f0.jpeg" alt="Enchanting Golden Apple" width="48%">
-  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
-</div>
-
-## Experience recovery
-
-Process an enchanted golden apple in one of these stations, then collect the result to receive the experience.
-
-| Station | Default output | Time | XP returned |
-| --- | --- | --- | --- |
-| Furnace | Gold nugget | 30 seconds / 600 ticks | 1,395 |
-| Smoker | Apple | 30 seconds / 600 ticks | 1,395 |
-| Blast furnace | Shattered Golden Apple | 10 seconds / 200 ticks | 395 |
-
-Times assume the normal rate of 20 game ticks per second. Each station can be configured separately. A campfire is not an experience-recovery station in this mod.
-
-## Shattered Golden Apple
-
-The mod registers this item as **`aste:shattered_golden_apple`**. By default it comes from the blast furnace. The screenshot below shows the item in a furnace configured to produce it.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/shattered-golden-apple-furnace.png" alt="Shattered Golden Apple">
-</div>
-
-| Property | Behavior |
-| --- | --- |
-| Food | Restores 4 hunger points and 9.6 saturation; can be eaten when full |
-| Resistance | Starts at Resistance V and steps down through IV, III, II and I, with 5 seconds per stage |
-| Other effects | Glowing and Invisibility for 5 seconds |
-| Healing | No direct healing, Regeneration or Absorption effect |
-| Brewing | Cannot replace an ordinary glistering melon slice in a brewing recipe |
-| Appearance | Italic name and enchantment glint; custom texture when the server pack is accepted |
-
-A datapack cannot register a new item ID. Its special apple uses a vanilla carrier instead. The carrier and component format depend on the datapack release; it is not a separate registered `aste:` item.
-
-## Settings
+### Settings
 
 OPs can open **`/aste settings`** and select **Apple Enchant**. When installed on its own, the command opens Apple Enchant's menu directly.
 
@@ -92,15 +102,24 @@ OPs can open **`/aste settings`** and select **Apple Enchant**. When installed o
 
 Menus support English, Simplified Chinese, Traditional Chinese and Japanese, following the player's language.
 
-## Advancements
+Cooking times above assume 20 game ticks per second: 600 ticks for the furnace and smoker, 200 for the blast furnace. A campfire does not return XP in this mod.
 
-Find Apple Enchant in the shared **golden-carrot advancement tree**:
+### Item details
 
-**Apple Enchant → Apple Enchanting → Take XP Back**
+The mod registers this item as **`aste:shattered_golden_apple`**. By default it comes from the blast furnace.
 
-The project entry introduces the mod. **Apple Enchanting** unlocks after a successful ritual. **Take XP Back** unlocks when the player collects the result and experience from an Apple Enchant recovery recipe. It does not require the output to be a Shattered Golden Apple.
+| Property | Behavior |
+| --- | --- |
+| Food | Restores 4 hunger points and 9.6 saturation; can be eaten when full |
+| Resistance | Starts at Resistance V and steps down through IV, III, II and I, with 5 seconds per stage |
+| Other effects | Glowing and Invisibility for 5 seconds |
+| Healing | No direct healing, Regeneration or Absorption effect |
+| Brewing | Cannot replace an ordinary glistering melon slice in a brewing recipe |
+| Appearance | Italic name and enchantment glint; custom texture when the server pack is accepted |
 
-## Migrating datapack items
+A datapack cannot register a new item ID. Its special apple uses a vanilla carrier instead. The carrier and component format depend on the datapack release; it is not a separate registered `aste:` item.
+
+### Migrating datapack items
 
 After switching to the mod edition, select **Migrate datapack item** at the end of the settings menu. This enables persistent migration for the world; it is not limited to the activating player's inventory.
 
@@ -111,18 +130,10 @@ After switching to the mod edition, select **Migrate datapack item** at the end 
 
 This transfers item identity; it does not make a 26.3 mod JAR compatible with older Minecraft versions.
 
-## Author’s note
-
-I wanted enchanted golden apples to be renewable through something you earn during survival. Experience gives the enchanting ritual a cost, and using the enchanting table keeps the process connected to familiar vanilla mechanics.
-
-Recovering experience gives players another choice about how to use an enchanted apple. The Shattered Golden Apple is the depleted result: it offers temporary, fading protection instead of the original apple's healing effects.
-
-I keep the datapack edition simple and use the mod edition for customization. For a broader food-focused setup, I also recommend my [Food Balance](https://modrinth.com/datapack/food-balance) and [Mooshroom Energy](https://modrinth.com/datapack/energy) projects.
-
-— aste
-
-## License and links
+### License and links
 
 **All Rights Reserved.** You may freely include this project in any modpack and share the official download page. Personal modifications are allowed. Other redistribution or public reuse of the code or assets requires permission.
 
 [Website](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [Source and issues](https://github.com/aste2d/apple-enchant) · [Support development](https://afdian.com/a/aste2d/plan)
+
+</details>
