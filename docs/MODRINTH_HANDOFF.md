@@ -1,6 +1,6 @@
 # Modrinth publishing record
 
-The author authorized direct Modrinth synchronization. The 26 native 1.3.1 files and 22 legacy-version 1.3.2 files have been published and their hashes and tags read back. See [published version IDs](modrinth-published.json).
+The author authorized direct Modrinth synchronization. The 26 native 1.3.1 files, 22 legacy-version 1.3.2 files and two 1.20.1 full-mod files (1.3.3) have been published and their hashes and tags read back. See [published version IDs](modrinth-published.json).
 
 ## Description and screenshots
 
@@ -16,7 +16,7 @@ For the Modrinth body, convert relative `LICENSE` links to the GitHub URL and pr
 
 ## Native releases
 
-Download the 26 native JARs from GitHub release `v1.3.1-native`. Their exact filenames, loader tags, Minecraft tags, version numbers and SHA-512 hashes are in `docs/release-manifest-1.3.1.json`.
+The 26 native JARs are available in GitHub release `v1.3.1-native`. Their exact filenames, loader tags, Minecraft tags, version numbers and SHA-512 hashes are in `docs/release-manifest-1.3.1.json`.
 
 Publish each JAR only for its listed loader and exact Minecraft release. These are full native implementations, not datapack wrappers. No Fabric API dependency is needed for Forge / NeoForge. They are server-side mods; the client mod is not required. The optional resource pack is offered by the server.
 
@@ -26,7 +26,7 @@ Read back the published versions, tags, descriptions and file hashes. `docs/nati
 
 ## 1.3.2: previously missing older versions
 
-Publish the 22 files from GitHub release `v1.3.2-legacy` using `docs/release-manifest-1.3.2.json`. This fills Minecraft 1.20.5–1.21.3 with current gameplay instead of the old 1.0.x downloads. The JARs are full mods with settings, native item identity, optional texture packs and item migration, not datapack wrappers.
+The 22 files are published from GitHub release `v1.3.2-legacy` using `docs/release-manifest-1.3.2.json`. This fills Minecraft 1.20.5–1.21.3 with current gameplay instead of the old 1.0.x downloads. The JARs are full mods with settings, native item identity, optional texture packs and item migration, not datapack wrappers.
 
 - Fabric / Quilt: six files; require the matching Fabric API. Client installation is not required.
 - NeoForge: six files; no Fabric API dependency.
@@ -39,4 +39,4 @@ The four READMEs now link to Modrinth and GitHub. The older-datapack brewing lim
 
 ## 1.3.3: Minecraft 1.20.1
 
-Two files cover full Fabric / Quilt and full Forge. Use `docs/release-manifest-1.3.3.json` for exact files and hashes. The author explicitly chose not to publish a 1.20.1 datapack. Do not add datapack or NeoForge tags to these files. Java 17 is required; Fabric / Quilt additionally requires the matching Fabric API.
+Two published files cover full Fabric / Quilt and full Forge. Use `docs/release-manifest-1.3.3.json` for exact files and hashes. The author explicitly chose not to publish a 1.20.1 datapack. Do not add datapack or NeoForge tags to these files. Java 17 is required; Fabric / Quilt additionally requires the matching Fabric API.

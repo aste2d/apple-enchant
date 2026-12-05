@@ -580,5 +580,30 @@
     "sha512": "21472c67f524a69969b24aa0a0e0ed7b769f6f1c6c5a1c9de8824feb503505919ac6caac705a8a08c5ece4e21d17fe3e76db5d1c8346e84dddb671d21748ac4f",
     "modrinth_id": "PkL9JG5G",
     "verified": true
+  },
+  {
+    "version": "1.3.3+mc1.20.1-fabric-quilt",
+    "games": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "d24cf00df3b68a59aa01b3f34ffd3418f94e5e534567c807adde268321b3bb8c67658aabc733250279aed874df51110f0c19ebaac1debbac7888959811502aa7",
+    "modrinth_id": "gKVPfW0I",
+    "verified": true
+  },
+  {
+    "version": "1.3.3+mc1.20.1-forge",
+    "games": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "5003592d87bb1d9adf428ad04725e5414bf8058f7768e5d039ed48cf216992a748a811d012a475adcffd058e2377ab6c3f541d8c2fb35b514b57e1307bb7d94f",
+    "modrinth_id": "Aeh7FYxk",
+    "verified": true
   }
 ]
