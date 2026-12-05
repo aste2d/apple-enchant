@@ -27,6 +27,8 @@ That is the experience needed to go from level 0 to level 30. Stopping early res
   <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
 </div>
 
+---
+
 ## Take XP back
 
 Cook an enchanted golden apple, then **take the result out** to collect the experience.
@@ -37,17 +39,25 @@ Cook an enchanted golden apple, then **take the result out** to collect the expe
 | Smoker | Apple | 30 seconds | 1,395 |
 | Blast furnace | Shattered Golden Apple | 10 seconds | 395 |
 
-## Shattered Golden Apple
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="Furnace" width="620">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-smoker.png" alt="Smoker" width="620">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-blast-furnace.png" alt="Blast furnace" width="620">
+</div>
+
+### Shattered Golden Apple
 
 An apple with its magic spent, but a little protection left.
 
 - Eat it for **Resistance that gradually fades over 25 seconds**.
 - It also gives **Glowing and Invisibility for 5 seconds**.
 - It restores **2 hunger icons**, even when you are full, but does not heal you.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/shattered-golden-apple-furnace.png" alt="Shattered Golden Apple">
-</div>
 
 ## Advancements
 
@@ -57,6 +67,8 @@ Look for Apple Enchant in the golden-carrot advancement tab.
 
 Enchant a golden apple to earn **Apple Enchanting**. Collect a cooked apple's result and experience to earn **Take XP Back**, whichever item it produces.
 
+---
+
 ## Author’s note
 
 I wanted enchanted golden apples to be renewable through something you earn during survival. Experience gives the enchanting ritual a cost, and using the enchanting table keeps the process connected to familiar vanilla mechanics.
@@ -64,8 +76,6 @@ I wanted enchanted golden apples to be renewable through something you earn duri
 Recovering experience gives players another choice about how to use an enchanted apple. The Shattered Golden Apple is the depleted result: it offers temporary, fading protection instead of the original apple's healing effects.
 
 For a broader food-focused setup, I also recommend my [Food Balance](https://modrinth.com/datapack/food-balance) and [Mooshroom Energy](https://modrinth.com/datapack/energy) projects.
-
-— aste
 
 ---
 
@@ -144,8 +154,27 @@ This transfers item identity; it does not make a 26.3 mod JAR compatible with ol
 
 </details>
 
-## License and links
+---
 
-**All Rights Reserved.** You may freely include this project in any modpack and share the official download page. Personal modifications are allowed. Other redistribution or public reuse of the code or assets requires permission.
+## License
 
-[Website](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [Source and issues](https://github.com/aste2d/apple-enchant) · [Support development](https://afdian.com/a/aste2d/plan)
+**All Rights Reserved**
+
+**You are free to:**
+
+- Include Apple Enchant in **any modpack**.
+- Share the official [Modrinth page](https://modrinth.com/datapack/apple-enchant).
+- Modify the code for **personal use**.
+
+**Without permission, you may not:**
+
+- Redistribute the project or its files separately from a modpack.
+- Reuse the code or assets in another public project.
+
+See [LICENSE](LICENSE) for the full terms.
+
+---
+
+Enjoy Apple Enchant? [Support its development](https://afdian.com/a/aste2d).
+
+[Website](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [Source and issues](https://github.com/aste2d/apple-enchant)

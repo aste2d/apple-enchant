@@ -13,3 +13,9 @@ The Apple Enchant banner uses Minecraft artwork from Minecraft Wiki, arranged wi
 - [Lit Furnace](https://minecraft.wiki/w/File:Lit_Furnace_(S).gif)
 
 Minecraft artwork belongs to Mojang/Microsoft and retains its original rights. The project's All Rights Reserved notice does not claim ownership of these source assets.
+
+## Cooking interface screenshots
+
+`xp-recovery-furnace.png`, `xp-recovery-smoker.png` and `xp-recovery-blast-furnace.png` are cropped Minecraft 26.3 client screenshots connected to the native NeoForge Apple Enchant test server. The interfaces were staged with the default inputs and outputs for illustration; cooking and XP recovery are tested separately.
+
+The screenshots retain the enchantment glint and use the installed Default Dark Mode resource pack (2024.6.0), with a private capture helper to make labels readable on 26.3. Only cropping was applied after capture. No generated replacement items or backgrounds are used. Minecraft and third-party UI artwork retain their original ownership.

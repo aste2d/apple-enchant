@@ -27,6 +27,8 @@
   <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
 </div>
 
+---
+
 ## 取回經驗
 
 把附魔金蘋果放進去加工，完成後**取出產物**，就能領回經驗。
@@ -37,17 +39,25 @@
 | 煙燻爐 | 蘋果 | 30 秒 | 1,395 點 |
 | 高爐 | 破碎金蘋果 | 10 秒 | 395 點 |
 
-## 破碎金蘋果
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="熔爐" width="620">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-smoker.png" alt="煙燻爐" width="620">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-blast-furnace.png" alt="高爐" width="620">
+</div>
+
+### 破碎金蘋果
 
 魔力耗盡後的蘋果，還留著一點保護你的力量。
 
 - 吃下後獲得**逐漸減弱的抗性，持續 25 秒**。
 - 同時獲得 **5 秒發光和隱形**。
 - 恢復 **2 格飢餓值**，吃飽時也能食用，但不會恢復生命值。
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/shattered-golden-apple-furnace.png" alt="Shattered Golden Apple">
-</div>
 
 ## 進度
 
@@ -57,6 +67,8 @@
 
 成功為一顆金蘋果附魔，解鎖「為蘋果附魔」。加工附魔金蘋果後取出產物並領回經驗，解鎖「取回經驗」，不要求產物一定是破碎金蘋果。
 
+---
+
 ## 作者的話
 
 我希望附魔金蘋果能重新成為可再生資源，同時讓取得它需要付出生存中的積累。經驗為附魔過程提供了代價，而附魔台讓這個過程仍然貼近熟悉的原版機制。
@@ -64,8 +76,6 @@
 取回經驗則給玩家另一種使用附魔金蘋果的選擇。破碎金蘋果是魔力消耗後的產物：它提供短暫、逐漸衰減的保護，而不保留原本的治療效果。
 
 如果想擴充食物玩法，也可以搭配我的 [Food Balance](https://modrinth.com/datapack/food-balance) 和 [Mooshroom Energy](https://modrinth.com/datapack/energy)。
-
-—— aste
 
 ---
 
@@ -144,8 +154,27 @@ OP 輸入 **`/aste settings`**，點選 **Apple Enchant**。單獨安裝本模�
 
 </details>
 
-## 授權與連結
+---
 
-**All Rights Reserved（保留所有權利）。** 可以自由加入任何整合包，也可以分享官方下載頁面。允許個人使用的修改；其他形式的再散布，或在公開專案中重用程式碼、素材，需取得許可。
+## 版權聲明
 
-[官網](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [原始碼與問題回報](https://github.com/aste2d/apple-enchant) · [支持開發](https://afdian.com/a/aste2d/plan)
+**保留所有權利（All Rights Reserved）**
+
+**你可以自由：**
+
+- 將 Apple Enchant 加入**任何整合包**。
+- 分享官方 [Modrinth 頁面](https://modrinth.com/datapack/apple-enchant)。
+- 修改程式碼，供**個人使用**。
+
+**未經許可，請勿：**
+
+- 在整合包之外單獨轉載、重新散布本專案或其檔案。
+- 將程式碼或素材用於其他公開專案。
+
+完整條款見 [LICENSE](LICENSE)。
+
+---
+
+喜歡 Apple Enchant？歡迎[支持後續開發](https://afdian.com/a/aste2d)。
+
+[官網](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [原始碼與問題回報](https://github.com/aste2d/apple-enchant)
