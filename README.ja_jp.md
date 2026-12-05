@@ -1,14 +1,8 @@
-<div align="center">
-
 # Apple Enchant
-
-*サバイバルのバランスを意識した仕組みで、エンチャントされた金のリンゴを再生可能にします。*
 
 [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
-<a href="https://modrinth.com/datapack/apple-enchant"><img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth"></a>
-
-</div>
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/apple-enchant) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/apple-enchant)
 
 ![金のリンゴをエンチャントして、経験値を取り戻す](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
 
@@ -22,9 +16,9 @@
 
 これはレベル 0 から 30 になるまでの経験値です。途中でやめると最初からやり直しになります。経験値が足りていれば、そのまま次のリンゴもエンチャントできます。
 
-<div align="center">
+<div align="left">
   <img src="https://cdn.modrinth.com/data/cached_images/cb49ed8c48e3f7be089ad9151ed6678e87cd07f0.jpeg" alt="Enchanting Golden Apple" width="48%">
-  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
+  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="Golden apple enchanting on an enchanting table" width="48%">
 </div>
 
 ---
@@ -39,21 +33,21 @@
 | 燻製器 | リンゴ | 30 秒 | 1,395 |
 | 溶鉱炉 | 砕けた金のリンゴ | 10 秒 | 395 |
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="かまど" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-smoker.png" alt="燻製器" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-blast-furnace.png" alt="溶鉱炉" width="620">
 </div>
 
 ### 砕けた金のリンゴ
 
-魔力を使い果たしたリンゴにも、身を守る力が少し残っています。
+溶鉱炉で作る砕けた金のリンゴは、一時的な防御効果を与えます。
 
 - 食べると**徐々に弱まる耐性が 25 秒間**続きます。
 - **発光と透明化も 5 秒間**付与されます。
@@ -69,13 +63,11 @@
 
 ---
 
-## 作者より
+## 制作のきっかけ
 
 エンチャントされた金のリンゴを、サバイバルで積み重ねたものを使って再び手に入れられるようにしたいと考えました。経験値を代価にし、エンチャントテーブルを使うことで、慣れ親しんだバニラの仕組みにつながる形にしています。
 
 経験値を回収する仕組みは、エンチャントされたリンゴの使い道にもう一つの選択肢を加えるものです。砕けた金のリンゴは、その力を使い果たした後の品です。元の回復効果ではなく、短時間で徐々に弱まる防御効果を与えます。
-
-食料の遊び方を広げたい場合は、私の [Food Balance](https://modrinth.com/datapack/food-balance) と [Mooshroom Energy](https://modrinth.com/datapack/energy) も合わせてご覧ください。
 
 ---
 
@@ -156,25 +148,17 @@ MOD 版へ切り替えたら、設定の末尾にある **Migrate datapack item�
 
 ---
 
-## ライセンス
+## License
 
-**All Rights Reserved（すべての権利を留保）**
+**All Rights Reserved**
 
-**自由に行えること：**
+✅ **You are free to:**
 
-- Apple Enchant を**任意の Mod パックに同梱**すること。
-- 公式 [Modrinth ページ](https://modrinth.com/datapack/apple-enchant)を共有すること。
-- **個人利用のために**コードを変更すること。
+- Add this mod or datapack to your modpacks (provided with the **[Modrinth download link](https://modrinth.com/datapack/apple-enchant)**).
+- Share the official [Modrinth page](https://modrinth.com/datapack/apple-enchant) with others.
+- Modify the code strictly for **personal use**.
 
-**許可が必要なこと：**
+❌ **Without explicit permission, you CANNOT:**
 
-- Mod パックへの同梱以外で、本プロジェクトやファイルを再配布すること。
-- コードや素材を別の公開プロジェクトで使用すること。
-
-詳しい条件は [LICENSE](LICENSE) をご覧ください。
-
----
-
-Apple Enchant を気に入っていただけたら、[開発をご支援ください](https://afdian.com/a/aste2d)。
-
-[公式サイト](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [ソースコード・不具合報告](https://github.com/aste2d/apple-enchant)
+- Reupload this mod or datapack or its files anywhere else.
+- Use the code, assets, or mechanics in other public projects.

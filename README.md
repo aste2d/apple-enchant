@@ -1,14 +1,8 @@
-<div align="center">
-
 # Apple Enchant
-
-*Reintroduces Enchanted Golden Apples through a balanced, survival-friendly mechanic.*
 
 [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
-<a href="https://modrinth.com/datapack/apple-enchant"><img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth"></a>
-
-</div>
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/apple-enchant) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/apple-enchant)
 
 ![Enchant golden apples and take XP back](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
 
@@ -22,9 +16,9 @@ Turn your experience into enchanted golden apples—or process an enchanted appl
 
 That is the experience needed to go from level 0 to level 30. Stopping early resets the ritual; keep sneaking to enchant more apples if you have enough XP.
 
-<div align="center">
+<div align="left">
   <img src="https://cdn.modrinth.com/data/cached_images/cb49ed8c48e3f7be089ad9151ed6678e87cd07f0.jpeg" alt="Enchanting Golden Apple" width="48%">
-  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
+  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="Golden apple enchanting on an enchanting table" width="48%">
 </div>
 
 ---
@@ -39,21 +33,21 @@ Cook an enchanted golden apple, then **take the result out** to collect the expe
 | Smoker | Apple | 30 seconds | 1,395 |
 | Blast furnace | Shattered Golden Apple | 10 seconds | 395 |
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="Furnace" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-smoker.png" alt="Smoker" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-blast-furnace.png" alt="Blast furnace" width="620">
 </div>
 
 ### Shattered Golden Apple
 
-An apple with its magic spent, but a little protection left.
+The blast furnace produces a Shattered Golden Apple with temporary defensive effects.
 
 - Eat it for **Resistance that gradually fades over 25 seconds**.
 - It also gives **Glowing and Invisibility for 5 seconds**.
@@ -69,13 +63,11 @@ Enchant a golden apple to earn **Apple Enchanting**. Collect a cooked apple's re
 
 ---
 
-## Author’s note
+## Design intent
 
 I wanted enchanted golden apples to be renewable through something you earn during survival. Experience gives the enchanting ritual a cost, and using the enchanting table keeps the process connected to familiar vanilla mechanics.
 
 Recovering experience gives players another choice about how to use an enchanted apple. The Shattered Golden Apple is the depleted result: it offers temporary, fading protection instead of the original apple's healing effects.
-
-For a broader food-focused setup, I also recommend my [Food Balance](https://modrinth.com/datapack/food-balance) and [Mooshroom Energy](https://modrinth.com/datapack/energy) projects.
 
 ---
 
@@ -160,21 +152,13 @@ This transfers item identity; it does not make a 26.3 mod JAR compatible with ol
 
 **All Rights Reserved**
 
-**You are free to:**
+✅ **You are free to:**
 
-- Include Apple Enchant in **any modpack**.
-- Share the official [Modrinth page](https://modrinth.com/datapack/apple-enchant).
-- Modify the code for **personal use**.
+- Add this mod or datapack to your modpacks (provided with the **[Modrinth download link](https://modrinth.com/datapack/apple-enchant)**).
+- Share the official [Modrinth page](https://modrinth.com/datapack/apple-enchant) with others.
+- Modify the code strictly for **personal use**.
 
-**Without permission, you may not:**
+❌ **Without explicit permission, you CANNOT:**
 
-- Redistribute the project or its files separately from a modpack.
-- Reuse the code or assets in another public project.
-
-See [LICENSE](LICENSE) for the full terms.
-
----
-
-Enjoy Apple Enchant? [Support its development](https://afdian.com/a/aste2d).
-
-[Website](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [Source and issues](https://github.com/aste2d/apple-enchant)
+- Reupload this mod or datapack or its files anywhere else.
+- Use the code, assets, or mechanics in other public projects.

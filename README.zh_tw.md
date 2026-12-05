@@ -1,14 +1,8 @@
-<div align="center">
-
 # Apple Enchant
-
-*以適合生存的方式，讓附魔金蘋果重新成為可再生資源。*
 
 [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
-<a href="https://modrinth.com/datapack/apple-enchant"><img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth"></a>
-
-</div>
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/apple-enchant) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/apple-enchant)
 
 ![附魔金蘋果，取回經驗](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
 
@@ -22,9 +16,9 @@
 
 這些經驗相當於從 0 級升到 30 級。中途停止需要重新開始；經驗足夠時，繼續潛行就能接著附魔下一顆。
 
-<div align="center">
+<div align="left">
   <img src="https://cdn.modrinth.com/data/cached_images/cb49ed8c48e3f7be089ad9151ed6678e87cd07f0.jpeg" alt="Enchanting Golden Apple" width="48%">
-  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
+  <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="Golden apple enchanting on an enchanting table" width="48%">
 </div>
 
 ---
@@ -39,21 +33,21 @@
 | 煙燻爐 | 蘋果 | 30 秒 | 1,395 點 |
 | 高爐 | 破碎金蘋果 | 10 秒 | 395 點 |
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="熔爐" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-smoker.png" alt="煙燻爐" width="620">
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-blast-furnace.png" alt="高爐" width="620">
 </div>
 
 ### 破碎金蘋果
 
-魔力耗盡後的蘋果，還留著一點保護你的力量。
+高爐產出的破碎金蘋果提供短暫的防禦效果。
 
 - 吃下後獲得**逐漸減弱的抗性，持續 25 秒**。
 - 同時獲得 **5 秒發光和隱形**。
@@ -69,13 +63,11 @@
 
 ---
 
-## 作者的話
+## 設計初衷
 
 我希望附魔金蘋果能重新成為可再生資源，同時讓取得它需要付出生存中的積累。經驗為附魔過程提供了代價，而附魔台讓這個過程仍然貼近熟悉的原版機制。
 
 取回經驗則給玩家另一種使用附魔金蘋果的選擇。破碎金蘋果是魔力消耗後的產物：它提供短暫、逐漸衰減的保護，而不保留原本的治療效果。
-
-如果想擴充食物玩法，也可以搭配我的 [Food Balance](https://modrinth.com/datapack/food-balance) 和 [Mooshroom Energy](https://modrinth.com/datapack/energy)。
 
 ---
 
@@ -156,25 +148,17 @@ OP 輸入 **`/aste settings`**，點選 **Apple Enchant**。單獨安裝本模�
 
 ---
 
-## 版權聲明
+## License
 
-**保留所有權利（All Rights Reserved）**
+**All Rights Reserved**
 
-**你可以自由：**
+✅ **You are free to:**
 
-- 將 Apple Enchant 加入**任何整合包**。
-- 分享官方 [Modrinth 頁面](https://modrinth.com/datapack/apple-enchant)。
-- 修改程式碼，供**個人使用**。
+- Add this mod or datapack to your modpacks (provided with the **[Modrinth download link](https://modrinth.com/datapack/apple-enchant)**).
+- Share the official [Modrinth page](https://modrinth.com/datapack/apple-enchant) with others.
+- Modify the code strictly for **personal use**.
 
-**未經許可，請勿：**
+❌ **Without explicit permission, you CANNOT:**
 
-- 在整合包之外單獨轉載、重新散布本專案或其檔案。
-- 將程式碼或素材用於其他公開專案。
-
-完整條款見 [LICENSE](LICENSE)。
-
----
-
-喜歡 Apple Enchant？歡迎[支持後續開發](https://afdian.com/a/aste2d)。
-
-[官網](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [原始碼與問題回報](https://github.com/aste2d/apple-enchant)
+- Reupload this mod or datapack or its files anywhere else.
+- Use the code, assets, or mechanics in other public projects.
