@@ -1,0 +1,10 @@
+{
+  "adv.aste.integration.loaded.apple_enchant.title": "Apple Enchant",
+  "adv.aste.integration.loaded.apple_enchant.description": "為金蘋果附魔，或透過加工回收經驗。",
+  "adv.aste.integration.apple_enchant.ritual.title": "為蘋果附魔",
+  "adv.aste.integration.apple_enchant.ritual.description": "在附魔台上成功為一個金蘋果附魔。",
+  "item.aste.shattered_golden_apple": "破碎的金蘋果",
+  "adv.aste.apple.take_xp_back.title": "取回經驗",
+  "adv.aste.apple.take_xp_back.description": "加工附魔金蘋果，取出產物並收回經驗。",
+  "aste.apple.datapack_notice": "這是資料包版本。如需更多自訂選項，請安裝模組版本。"
+}

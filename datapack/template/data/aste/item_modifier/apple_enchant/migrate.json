@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:glistering_melon_slice",
+    "predicates": {
+      "minecraft:custom_data": {
+        "aste_shattered_apple": true
+      }
+    }
+  },
+  "on_pass": {
+    "type": "minecraft:sequence",
+    "functions": [
+      {
+        "type": "minecraft:set_item",
+        "item": "minecraft:poisonous_potato"
+      },
+      {
+        "type": "minecraft:set_components",
+        "components": {
+          "minecraft:custom_name": {
+            "translate": "item.aste.shattered_golden_apple",
+            "fallback": "Shattered Golden Apple",
+            "color": "light_purple",
+            "italic": true
+          },
+          "minecraft:food": {
+            "nutrition": 4,
+            "saturation": 9.6,
+            "can_always_eat": true
+          },
+          "minecraft:rarity": "rare",
+          "minecraft:enchantment_glint_override": true,
+          "minecraft:consumable": {
+            "on_consume_effects": [
+              {
+                "type": "minecraft:apply_effects",
+                "effects": [
+                  {
+                    "id": "minecraft:glowing",
+                    "amplifier": 0,
+                    "duration": 100,
+                    "ambient": true
+                  },
+                  {
+                    "id": "minecraft:invisibility",
+                    "amplifier": 0,
+                    "duration": 100,
+                    "ambient": true
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 4,
+                    "duration": 100
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 3,
+                    "duration": 200
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 2,
+                    "duration": 300
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 1,
+                    "duration": 400
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 0,
+                    "duration": 500
+                  }
+                ],
+                "probability": 1
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "aste_shattered_apple": true
+          },
+          "minecraft:item_model": "minecraft:glistering_melon_slice",
+          "!minecraft:profile": {}
+        }
+      }
+    ]
+  }
+}

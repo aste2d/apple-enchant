@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:enchanted_golden_apple",
+  "result": {
+    "id": "minecraft:apple"
+  },
+  "experience": 1395,
+  "cookingtime": 1200
+}

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "legacy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glistering_melon_slice",
+            "predicates": {
+              "minecraft:custom_data": {
+                "aste_shattered_apple": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "aste:apple_enchant/migrate"
+  }
+}

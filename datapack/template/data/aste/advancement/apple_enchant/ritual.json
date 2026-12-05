@@ -1,0 +1,23 @@
+{
+  "parent": "aste:loaded/apple_enchant",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "adv.aste.integration.apple_enchant.ritual.title",
+      "fallback": "Apple Enchanting"
+    },
+    "description": {
+      "translate": "adv.aste.integration.apple_enchant.ritual.description",
+      "fallback": "Enchant a golden apple at an enchanting table."
+    },
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

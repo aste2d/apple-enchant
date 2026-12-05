@@ -72,18 +72,28 @@ For a broader food-focused setup, I also recommend my [Food Balance](https://mod
 <details>
 <summary>Installation, settings and technical details</summary>
 
-These details describe **Fabric mod 1.3.0 for Minecraft 26.3**. Older datapack releases can use different recipes; check the release for your Minecraft version. The gameplay above uses the current default settings, which server operators can change.
+These details describe **Apple Enchant 1.3.0**. Older datapack releases can use different recipes; check the release for your Minecraft version. The gameplay above uses the current default settings, which server operators can change.
+
+### Minecraft compatibility
+
+| Edition | Supported releases |
+| --- | --- |
+| Full Fabric / Quilt mod | 1.21.4–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
+| Forge / NeoForge fixed-rule wrapper | Same releases as above |
+| Standalone datapack | 1.21.2–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
+
+Choose the file tagged for your Minecraft version. Full feature parity is not provided on 1.20.5–1.21.1: those releases lack the independent item-model component needed by this datapack design. The full mod has not been ported to 1.21.2–1.21.3. Older downloads remain available, but are not labeled 1.3.0. See the [compatibility test record](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md).
 
 ### Editions and installation
 
 | | Mod edition | Datapack edition |
 | --- | --- | --- |
-| Installation | Dedicated Fabric server; requires Fabric API and Java 25 for 26.3 | Install the matching release in the world's `datapacks` folder |
+| Installation | Dedicated Fabric or Quilt server with Fabric API; Java 21 for 1.21.x, Java 25 for 26.x | Install the matching release in the world's `datapacks` folder |
 | Configuration | In-game settings for OPs | Fixed rules; no settings menu |
 | Item appearance | Custom 16×16 texture through an optional server resource pack | Enchanted vanilla glistering melon appearance |
 | Client requirements | No client mod required | No client mod or resource pack required |
 
-Download from [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). Use one edition at a time. Put the mod JAR in the server's `mods` folder and restart. Older Modrinth-generated mod packages wrap the datapack; they do not contain the newer Fabric settings or resource-pack system.
+Download from [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). Use one edition at a time. Put the mod JAR in the server's `mods` folder and restart. Forge/NeoForge 1.3.0 packages are fixed-rule datapack wrappers; they do not include the full mod’s settings or resource-pack system.
 
 The mod includes resource-pack support. Players who accept the pack see the custom apple; players who decline it see an enchanted glistering melon slice. Its gameplay remains the same.
 

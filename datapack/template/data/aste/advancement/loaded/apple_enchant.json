@@ -1,0 +1,33 @@
+{
+  "parent": "aste:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "text": "Apple Enchant",
+      "hover_event": {
+        "action": "show_text",
+        "value": {
+          "translate": "aste.apple.datapack_notice",
+          "fallback": "This is the datapack version. For additional customization, install the mod version instead."
+        }
+      },
+      "click_event": {
+        "action": "open_url",
+        "url": "https://modrinth.com/mod/apple-enchant"
+      }
+    },
+    "description": {
+      "translate": "adv.aste.integration.loaded.apple_enchant.description",
+      "fallback": "Enchant golden apples and recover experience."
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "loaded": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

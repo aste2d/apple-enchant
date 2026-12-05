@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "collected": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": [
+          "aste:apple_furnace",
+          "aste:apple_smoker",
+          "aste:apple_blast_furnace"
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "aste:apple_enchant/recover"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "minecraft:enchanted_golden_apple",
+  "result": {
+    "id": "minecraft:gold_nugget"
+  },
+  "experience": 1395,
+  "cookingtime": 600
+}

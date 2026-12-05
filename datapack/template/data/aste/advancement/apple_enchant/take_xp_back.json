@@ -1,0 +1,23 @@
+{
+  "parent": "aste:apple_enchant/ritual",
+  "display": {
+    "icon": {
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "adv.aste.apple.take_xp_back.title",
+      "fallback": "Take XP Back"
+    },
+    "description": {
+      "translate": "adv.aste.apple.take_xp_back.description",
+      "fallback": "Recover experience by processing an enchanted golden apple."
+    },
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

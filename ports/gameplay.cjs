@@ -1,0 +1,64 @@
+// Runs against an isolated, offline, localhost-only acceptance server.
+const mineflayer = require(process.env.APPLE_MINEFLAYER || '/tmp/kqc-tools/bot/node_modules/mineflayer');
+const [game,port] = process.argv.slice(2);
+const version=game==='1.21.7'?'1.21.8':(/^26\.1\./.test(game)?'26.1':game);
+const bot=mineflayer.createBot({username:'AppleTest',host:'127.0.0.1',port:Number(port),version,auth:'offline'});
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+bot._client.on('packet',(data,meta)=>{if(meta.name==='resource_pack_send'||meta.name==='add_resource_pack'){bot._client.write('resource_pack_receive',{uuid:data.uuid,result:1});}});
+let chats=[];
+bot.on('messagestr',m=>{chats.push(m);console.log(m)});
+bot.on('error',e=>{console.error(e);process.exit(1)});
+bot.on('kicked',m=>{console.error('kicked',m);process.exit(1)});
+setTimeout(()=>{console.error('GAMEPLAY_TIMEOUT');process.exit(1)},70000).unref();
+async function cmd(c){bot.chat('/'+c);await wait(200)}
+async function check(c,label){
+ await cmd(c+' run say APPLE_ASSERT_'+label);
+ for(let i=0;i<20 && !chats.some(m=>m.includes('APPLE_ASSERT_'+label));i++)await wait(100);
+ if(!chats.some(m=>m.includes('APPLE_ASSERT_'+label)))throw new Error(label);
+}
+bot.once('spawn',async()=>{
+ try{
+  bot.on('physicsTick',()=>bot._client.write('tick_end',{}));
+  if(bot.registry.version['>=']('1.21.4'))bot._client.write('player_loaded',{});
+  await wait(500);
+  await cmd('gamemode survival');await cmd('clear @s');await cmd('effect clear @s');
+  await cmd('advancement revoke @s from aste:loaded/apple_enchant');
+  await cmd('fill 0 99 0 5 99 3 stone');
+  await cmd('setblock 4 100 0 enchanting_table');
+  await cmd('tp @s 4.5 100.75 0.5');
+  await cmd('kill @e[type=experience_orb]');await cmd('kill @e[type=item]');
+  await cmd('experience set @s 30 levels');await cmd('experience set @s 0 points');
+  await cmd('give @s golden_apple');
+  bot.setControlState('sneak',true);bot._client.write('player_input',{inputs:{shift:true}});
+  if(bot.registry.version['<']('1.21.6'))bot._client.write('entity_action',{entityId:bot.entity.id,actionId:'start_sneaking',jumpBoost:0});
+  await wait(4200);
+  console.log('BOT_POSITION',bot.entity.position.toString());
+  bot.setControlState('sneak',false);bot._client.write('player_input',{inputs:{shift:false}});
+  if(bot.registry.version['<']('1.21.6'))bot._client.write('entity_action',{entityId:bot.entity.id,actionId:'stop_sneaking',jumpBoost:0});
+  if(!bot.inventory.items().some(i=>i.name==='enchanted_golden_apple'))throw new Error('enchanting ritual');
+  await check('execute if entity @s[advancements={aste:apple_enchant/ritual=true}]','ritual');
+  console.log('EXPERIENCE_AFTER_RITUAL',bot.experience);await cmd('experience query @s levels');await cmd('experience query @s points');
+  await check('execute if entity @s[level=0]','xp_spent');
+  await check('execute unless entity @s[advancements={aste:apple_enchant/take_xp_back=true}]','recovery_not_automatic');
+  await cmd('tp @s 0.5 100 1.5');await wait(700);
+  const furnace=await bot.openFurnace(bot.blockAt(bot.entity.position.floored().offset(0,0,-1)));
+  if(furnace.outputItem()?.name!=='gold_nugget')throw new Error('furnace output');
+  await furnace.takeOutput();furnace.close();
+  for(let i=0;i<80 && bot.experience.points!==1395;i++)await wait(100);
+  console.log('EXPERIENCE_RECOVERED',bot.experience);
+  await check('execute if entity @s[advancements={aste:apple_enchant/take_xp_back=true}]','recovered_advancement');
+  if(bot.experience.points!==1395)throw new Error('recovered XP is not 1395');
+  console.log('APPLE_ASSERT_recovered_xp');
+  await cmd('tp @s 2.5 100 1.5');await wait(500);
+  const blast=await bot.openFurnace(bot.blockAt(bot.entity.position.floored().offset(0,0,-1)));
+  if(blast.outputItem()?.name!=='poisonous_potato')throw new Error('special apple carrier');
+  await blast.takeOutput();blast.close();await wait(300);
+  const apple=bot.inventory.items().find(i=>i.name==='poisonous_potato');
+  await bot.equip(apple,'hand');bot.activateItem();await wait(2100);bot.deactivateItem();await wait(300);
+  const poison=bot.registry.effectsByName.Poison||bot.registry.effectsByName.poison;
+  if(poison && bot.entity.effects[poison.id])throw new Error('carrier poison survived');
+  const resistance=bot.registry.effectsByName.Resistance||bot.registry.effectsByName.resistance;
+  if(!resistance || !bot.entity.effects[resistance.id])throw new Error('resistance missing');
+  console.log('APPLE_GAMEPLAY_PASS');bot.quit();setTimeout(()=>process.exit(0),200);
+ }catch(e){console.error('APPLE_GAMEPLAY_FAIL',e);bot.quit();setTimeout(()=>process.exit(1),200)}
+});
