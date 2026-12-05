@@ -4,7 +4,18 @@ const [game,port] = process.argv.slice(2);
 const version=game==='1.21.7'?'1.21.8':(/^26\.1\./.test(game)?'26.1':game);
 const bot=mineflayer.createBot({username:'AppleTest',host:'127.0.0.1',port:Number(port),version,auth:'offline'});
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-bot._client.on('packet',(data,meta)=>{if(meta.name==='resource_pack_send'||meta.name==='add_resource_pack'){bot._client.write('resource_pack_receive',{uuid:data.uuid,result:1});}});
+let packResult;
+bot._client.on('packet',(data,meta)=>{if(meta.name==='resource_pack_send'||meta.name==='add_resource_pack'){
+ if(process.env.APPLE_NATIVE_EXTENDED==='1') packResult=(async()=>{
+  try{
+   const res=await fetch(data.url);const bytes=Buffer.from(await res.arrayBuffer());
+   const hash=require('node:crypto').createHash('sha1').update(bytes).digest('hex');
+   if(!res.ok||hash!==data.hash)throw new Error('pack hash / HTTP status');
+   console.log('APPLE_ASSERT_resource_pack_http_sha1',hash);return true;
+  }catch(e){console.error('PACK_CHECK_FAILED',e);return false;}
+ })();
+ bot._client.write('resource_pack_receive',{uuid:data.uuid,result:1});
+}});
 let chats=[];
 bot.on('messagestr',m=>{chats.push(m);console.log(m)});
 bot.on('error',e=>{console.error(e);process.exit(1)});
@@ -59,6 +70,10 @@ bot.once('spawn',async()=>{
   if(poison && bot.entity.effects[poison.id])throw new Error('carrier poison survived');
   const resistance=bot.registry.effectsByName.Resistance||bot.registry.effectsByName.resistance;
   if(!resistance || !bot.entity.effects[resistance.id])throw new Error('resistance missing');
+  if(process.env.APPLE_NATIVE_EXTENDED==='1') {
+   if(!await packResult)throw new Error('optional resource pack missing / invalid');
+   await require('./native_gameplay.cjs')({bot,cmd,check,wait,chats});
+  }
   console.log('APPLE_GAMEPLAY_PASS');bot.quit();setTimeout(()=>process.exit(0),200);
  }catch(e){console.error('APPLE_GAMEPLAY_FAIL',e);bot.quit();setTimeout(()=>process.exit(1),200)}
 });

@@ -1,0 +1,314 @@
+[
+  {
+    "version": "1.3.1+mc1.21.4-forge",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.4-forge.jar",
+    "size": 245770,
+    "sha512": "bc289751e867d1dbcdeb010e7996f9f0f236a02ab5362eeed03574623ed359505c1060ffb69989b06fd0860377894712a7f1e00059fd4689fc0dd58c51b8c96f"
+  },
+  {
+    "version": "1.3.1+mc1.21.4-neoforge",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.4-neoforge.jar",
+    "size": 245737,
+    "sha512": "cfc7dbb6e89e05ba637e359c248d91bcf5a612ccc87e14809d2bfa40bc3f04d5b90d1c70c6386537a692dc4e5171ed7d3e7cf034fe3599e6cd6a2e6464735294"
+  },
+  {
+    "version": "1.3.1+mc1.21.5-forge",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.5-forge.jar",
+    "size": 245642,
+    "sha512": "49a2bceb123f605e1cfd631bf9f79d581dbc6ae3147aa801ec2b3acc6ed8eb8f459bf3371dd89a080ca4af9d97af2f2ee4137ff27fb7c67b697a1c81d88e28f3"
+  },
+  {
+    "version": "1.3.1+mc1.21.5-neoforge",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.5-neoforge.jar",
+    "size": 245610,
+    "sha512": "584451215290b7b860d911f2c3f425fbe650e20a7bec9bd0457fd757904fb2fa91eaf56b5aefc8c3f62a2162b1fc116e8fb6304ba06da3f3ea8808354581fa49"
+  },
+  {
+    "version": "1.3.1+mc1.21.6-forge",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.6-forge.jar",
+    "size": 245680,
+    "sha512": "ad2869ea161c816d1dc4a8f48b0cba0c72672c7a1693ad948a8b3b5dc28cc3c71d7c0d05d9b6b20f1c64cc0d1ae4b37d345c78af1e1b94c857c40986601ae906"
+  },
+  {
+    "version": "1.3.1+mc1.21.6-neoforge",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.6-neoforge.jar",
+    "size": 245607,
+    "sha512": "36b364adb87b27f4f28832b09aaf62de3ee293e0a9d0acbcb7a42ba547e697860f75c10d073eab292f49ccdfaab36cefe76b6de91600fb5674faafaae50dfa57"
+  },
+  {
+    "version": "1.3.1+mc1.21.7-forge",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.7-forge.jar",
+    "size": 245680,
+    "sha512": "9437acfd1b27dc3be8e7a137f1bcd6971902c25dac3e3a972cfcee7e0e01b5d9f485e2d48bf5131d1338cb2f5c6f701eadccb84277bc19576792311d22c7e828"
+  },
+  {
+    "version": "1.3.1+mc1.21.7-neoforge",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.7-neoforge.jar",
+    "size": 245607,
+    "sha512": "d76e313c256ae81366e457b65a58005c749ba632f95ced731e1b77b91a6165f90930af7eff2a33d63e8666efdb707d242ee91057caac50ed8f0b5d5c459a9a5e"
+  },
+  {
+    "version": "1.3.1+mc1.21.8-forge",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.8-forge.jar",
+    "size": 245680,
+    "sha512": "00dd84278f41fd9e403d20039303fb349af4b63d7bff420add3d0cbcbac2745b52a951e2723218b358d37c60e6d5a403b548b7790d2b9d14cf2a5ed744186b1c"
+  },
+  {
+    "version": "1.3.1+mc1.21.8-neoforge",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.8-neoforge.jar",
+    "size": 245607,
+    "sha512": "c5b98c7c6f4b47e036ae0a8e9df74b62de97a116376e7e410c0b6bd77bb1624fbb12f7bfcc0cfab7f3c9ec08632b452790b20b6baba40318da87cfbaa6153bbc"
+  },
+  {
+    "version": "1.3.1+mc1.21.9-forge",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.9-forge.jar",
+    "size": 245682,
+    "sha512": "6f399a0e32aaff2d6e585faa8939dca0f5b4d449d8883a0dff8eefc823eb531b249f4c3367454e8fc229ed800c0b2eea7b380137757a4920dcb75c10953e477d"
+  },
+  {
+    "version": "1.3.1+mc1.21.9-neoforge",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.9-neoforge.jar",
+    "size": 245609,
+    "sha512": "455ebfaad3ca4d869f0005570dcad85a90eafb5fe28cdf8fc3e47006d3bdda2998211581fbe8d0cb19ee54642123c9499b5bc3dbc2fea505e63b91685f31874d"
+  },
+  {
+    "version": "1.3.1+mc1.21.10-forge",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.10-forge.jar",
+    "size": 245682,
+    "sha512": "f12c9dbe7326389c3ba187671380eb6ab60e4482cdfc5f29036adc4384570396c9f0af5dfb8e56c315048c4227455841d9dd3a4704540668f3fae66ae6717da9"
+  },
+  {
+    "version": "1.3.1+mc1.21.10-neoforge",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.10-neoforge.jar",
+    "size": 245609,
+    "sha512": "105ddde9389f2e797e503c561cd456801cf15713d1db6dba3d0aade7fea2b6a572765a47b492ad04187324992b43ecc1a924c108e469ad23297abc94b0926164"
+  },
+  {
+    "version": "1.3.1+mc1.21.11-forge",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.11-forge.jar",
+    "size": 245762,
+    "sha512": "731a7a094b3ec7fac13157977c3704b8212ecd4350a4ce961a0337b1854b06c760b01716ffa0221d8b17303604f000b08056798b76cb1f714abfc58e9603a1cc"
+  },
+  {
+    "version": "1.3.1+mc1.21.11-neoforge",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+1.21.11-neoforge.jar",
+    "size": 245688,
+    "sha512": "62f2ef3b3d4d06133e7ea30bb20522b541d2b87a43141611ee6cd6cb1721c719c797e1ff9d7eaef41398b2e840ae278b77343c923e415d3271ee1b2029ddaf98"
+  },
+  {
+    "version": "1.3.1+mc26.1-forge",
+    "games": [
+      "26.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1-forge.jar",
+    "size": 248680,
+    "sha512": "f337e42c6c54643e12bcebafee8a6a70c777de8ee9161fadac51237d3489d0b2545066a046835c38ea27f3832b806a7f28fea1d34e9f5eed129ce9b9862e6ba4"
+  },
+  {
+    "version": "1.3.1+mc26.1-neoforge",
+    "games": [
+      "26.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1-neoforge.jar",
+    "size": 248623,
+    "sha512": "d00ba251f2236f5c6519eb7a587321fa868109b0426949ea12cd2c346d0ea49b42dae705c9422b589f89b09ce24c258532b765e0cfe68568711dd44ee3e9e913"
+  },
+  {
+    "version": "1.3.1+mc26.1.1-forge",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1.1-forge.jar",
+    "size": 248682,
+    "sha512": "e37087e9c3c1a8a3eee6b2ad459cb3f969ac827f29619c7f1bc913b80cf15e81f77fc43065b42a8a205dc86814d4d4c0bfa731e550a5f2fc375d6e69f260dacb"
+  },
+  {
+    "version": "1.3.1+mc26.1.1-neoforge",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1.1-neoforge.jar",
+    "size": 248625,
+    "sha512": "4e3fc5f3188f69bbfdafeaacf66ec3e4c6e79982bbda456c6bedc92c1cd89d50ab1efb10cd432b96a1032e49540ed51ee042f1e3fd2ce5a5f4f4915e6ca4dfee"
+  },
+  {
+    "version": "1.3.1+mc26.1.2-forge",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1.2-forge.jar",
+    "size": 248682,
+    "sha512": "62700c2dc0b9631397ec211733a6ecbafb5e197aecbbeba9e8965dd77777798d4e427e181a2b09d4684717fb0ffd4665fa8ff2b797df12257447b9694e411bbc"
+  },
+  {
+    "version": "1.3.1+mc26.1.2-neoforge",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+26.1.2-neoforge.jar",
+    "size": 248626,
+    "sha512": "29b1a0c8a15bae8ec4b839f280b7f31fa6c89682c34ffb8f6c0ecfae10224151cd3e73821b327400cb71a1e1a8fc7869696052c648e9609259f8216cf2989763"
+  },
+  {
+    "version": "1.3.1+mc26.2-forge",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+26.2-forge.jar",
+    "size": 248680,
+    "sha512": "90b01c1b6973a425d713226db1e9a8be92bce91cbef2200397fd72a26a8fe677b0415e15bee480ac808326cf4eb4aba93325c3745643ed759e026690eae8a4b5"
+  },
+  {
+    "version": "1.3.1+mc26.2-neoforge",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+26.2-neoforge.jar",
+    "size": 248625,
+    "sha512": "825ec3e71932ebf62b225771c60bb1fab7dceec98a2dc0651c82a812c5890807ece8b7cdc5268fa47a6819fe43a5af6aeb5b05eece57c86b37bd3a7397081eef"
+  },
+  {
+    "version": "1.3.1+mc26.3-forge",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "file": "apple-enchant-1.3.1+26.3-forge.jar",
+    "size": 248736,
+    "sha512": "d5584083b646c3c59304613ca52c4fa22dab3fdc213ce43d77e7de83a61e21bd299c49bdea3c17a820e5bba140f49a8d0571092d28ae8d0bc9ea298d9b3b1b2e"
+  },
+  {
+    "version": "1.3.1+mc26.3-neoforge",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "file": "apple-enchant-1.3.1+26.3-neoforge.jar",
+    "size": 248681,
+    "sha512": "df9596c30a8b70f81c0226459b1fd7169daff8125ea5f83e4e6f8d407d593e7edb018dd266f0c074d2c01aab9957d39018c96deb18ab6828b44c35fab247ae1a"
+  }
+]

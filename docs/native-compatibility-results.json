@@ -1,0 +1,435 @@
+[
+  {
+    "game": "1.21.4",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.4-54.1.22",
+    "extended_gameplay": true,
+    "checks": [
+      "container_migrated",
+      "custom_recipe_blast_furnace",
+      "custom_recipe_furnace",
+      "custom_recipe_smoker",
+      "invalid_speed_rejected",
+      "inventory_click_preserves_native_identity",
+      "inventory_migrated",
+      "migrated_wire_identity",
+      "migration_count",
+      "migration_persisted",
+      "negative_xp_rejected",
+      "non_op_edit_rejected",
+      "ordinary_melon_unchanged",
+      "recovered_advancement",
+      "recovered_xp",
+      "recovery_not_automatic",
+      "resource_pack_http_sha1",
+      "ritual",
+      "setting_blast_furnace_false",
+      "setting_blast_furnace_output_minecraft:diamond",
+      "setting_blast_furnace_time_40",
+      "setting_blast_furnace_true",
+      "setting_blast_furnace_xp_17",
+      "setting_furnace_false",
+      "setting_furnace_output_minecraft:diamond",
+      "setting_furnace_time_40",
+      "setting_furnace_true",
+      "setting_furnace_xp_17",
+      "setting_levels",
+      "setting_ritual",
+      "setting_smoker_false",
+      "setting_smoker_output_minecraft:diamond",
+      "setting_smoker_time_40",
+      "setting_smoker_true",
+      "setting_smoker_xp_17",
+      "setting_speed",
+      "setting_xp",
+      "settings_page_one",
+      "settings_page_two",
+      "vanilla_statistics_after_eating",
+      "xp_spent"
+    ]
+  },
+  {
+    "game": "1.21.4",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.4.161"
+  },
+  {
+    "game": "1.21.5",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.5-55.1.18"
+  },
+  {
+    "game": "1.21.5",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.5.101"
+  },
+  {
+    "game": "1.21.6",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.6-56.0.9"
+  },
+  {
+    "game": "1.21.6",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.6.20-beta"
+  },
+  {
+    "game": "1.21.7",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.7-57.0.3"
+  },
+  {
+    "game": "1.21.7",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.8.57"
+  },
+  {
+    "game": "1.21.8",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.8-58.1.26"
+  },
+  {
+    "game": "1.21.8",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.8.57"
+  },
+  {
+    "game": "1.21.9",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.9-59.0.5"
+  },
+  {
+    "game": "1.21.9",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.8.57"
+  },
+  {
+    "game": "1.21.10",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.10-60.1.18"
+  },
+  {
+    "game": "1.21.10",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.10.64"
+  },
+  {
+    "game": "1.21.11",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "1.21.11-61.2.5"
+  },
+  {
+    "game": "1.21.11",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "21.11.48"
+  },
+  {
+    "game": "26.1",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1-62.0.9"
+  },
+  {
+    "game": "26.1",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1.0.19-beta",
+    "extended_gameplay": true,
+    "checks": [
+      "container_migrated",
+      "custom_recipe_blast_furnace",
+      "custom_recipe_furnace",
+      "custom_recipe_smoker",
+      "invalid_speed_rejected",
+      "inventory_click_preserves_native_identity",
+      "inventory_migrated",
+      "migrated_wire_identity",
+      "migration_count",
+      "migration_persisted",
+      "negative_xp_rejected",
+      "non_op_edit_rejected",
+      "ordinary_melon_unchanged",
+      "recovered_advancement",
+      "recovered_xp",
+      "recovery_not_automatic",
+      "resource_pack_http_sha1",
+      "ritual",
+      "setting_blast_furnace_false",
+      "setting_blast_furnace_output_minecraft:diamond",
+      "setting_blast_furnace_time_40",
+      "setting_blast_furnace_true",
+      "setting_blast_furnace_xp_17",
+      "setting_furnace_false",
+      "setting_furnace_output_minecraft:diamond",
+      "setting_furnace_time_40",
+      "setting_furnace_true",
+      "setting_furnace_xp_17",
+      "setting_levels",
+      "setting_ritual",
+      "setting_smoker_false",
+      "setting_smoker_output_minecraft:diamond",
+      "setting_smoker_time_40",
+      "setting_smoker_true",
+      "setting_smoker_xp_17",
+      "setting_speed",
+      "setting_xp",
+      "settings_page_one",
+      "settings_page_two",
+      "vanilla_statistics_after_eating",
+      "xp_spent"
+    ]
+  },
+  {
+    "game": "26.1.1",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1.1-63.0.2"
+  },
+  {
+    "game": "26.1.1",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1.1.15-beta"
+  },
+  {
+    "game": "26.1.2",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1.2-64.1.6"
+  },
+  {
+    "game": "26.1.2",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.1.2.130"
+  },
+  {
+    "game": "26.2",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.2-65.1.6"
+  },
+  {
+    "game": "26.2",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.2.0.95"
+  },
+  {
+    "game": "26.3",
+    "loader": "forge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.3-66.1.9"
+  },
+  {
+    "game": "26.3",
+    "loader": "neoforge",
+    "compiled": true,
+    "startup": true,
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "shattered_golden_apple": true
+    },
+    "reload": true,
+    "loader_version": "26.3.0.119",
+    "real_client": {
+      "version": "26.3",
+      "resource_pack_accepted": true,
+      "vanilla_item_hover": true,
+      "all_three_menus": true,
+      "appleskin": true
+    }
+  }
+]
