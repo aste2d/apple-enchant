@@ -6,6 +6,8 @@
 
 経験値を使って金のリンゴをエンチャントしたり、加工して経験値を取り戻したりできます。初期設定での遊び方を紹介します。
 
+Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md)
+
 ## 金のリンゴをエンチャントする
 
 1. インベントリに金のリンゴを入れます。
@@ -145,8 +147,6 @@ MOD 版へ切り替えたら、設定の末尾にある **Migrate datapack item�
 </details>
 
 ---
-
-Other languages: [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
 ## License
 

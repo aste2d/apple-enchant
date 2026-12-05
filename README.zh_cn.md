@@ -6,6 +6,8 @@
 
 用经验为金苹果附魔，也可以加工附魔金苹果，把经验取回来。下面介绍默认玩法。
 
+Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
+
 ## 为金苹果附魔
 
 1. 在背包里放一颗金苹果。
@@ -145,8 +147,6 @@ OP 输入 **`/aste settings`**，点击 **Apple Enchant**。单独安装本模�
 </details>
 
 ---
-
-Other languages: [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
 ## License
 

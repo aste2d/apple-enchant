@@ -6,6 +6,8 @@
 
 Turn your experience into enchanted golden apples—or process an enchanted apple to get experience back. Here is how it works with the default settings.
 
+Read in other languages: [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
+
 ## Enchant a golden apple
 
 1. Put a golden apple in your inventory.
@@ -145,8 +147,6 @@ This transfers item identity; it does not make a 26.3 mod JAR compatible with ol
 </details>
 
 ---
-
-Other languages: [English](https://github.com/aste2d/apple-enchant/blob/main/README.md) · [简体中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/apple-enchant/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/apple-enchant/blob/main/README.ja_jp.md)
 
 ## License
 
