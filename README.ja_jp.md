@@ -130,10 +130,10 @@ MOD 版へ切り替えたら、設定の末尾にある **Migrate datapack item�
 
 これはアイテムを移行する機能です。26.3 向けの MOD JAR を古い Minecraft で動かす機能ではありません。
 
-### ライセンスとリンク
+</details>
+
+## ライセンスとリンク
 
 **All Rights Reserved（すべての権利を留保）。** どの MOD パックにも自由に同梱でき、公式ダウンロードページの共有も可能です。個人利用のための改変は認めています。それ以外の再配布や、公開プロジェクトでのコード・素材の再利用には許可が必要です。
 
 [公式サイト](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [ソースコード・不具合報告](https://github.com/aste2d/apple-enchant) · [開発を支援](https://afdian.com/a/aste2d/plan)
-
-</details>

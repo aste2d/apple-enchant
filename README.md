@@ -130,10 +130,10 @@ After switching to the mod edition, select **Migrate datapack item** at the end 
 
 This transfers item identity; it does not make a 26.3 mod JAR compatible with older Minecraft versions.
 
-### License and links
+</details>
+
+## License and links
 
 **All Rights Reserved.** You may freely include this project in any modpack and share the official download page. Personal modifications are allowed. Other redistribution or public reuse of the code or assets requires permission.
 
 [Website](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [Source and issues](https://github.com/aste2d/apple-enchant) · [Support development](https://afdian.com/a/aste2d/plan)
-
-</details>

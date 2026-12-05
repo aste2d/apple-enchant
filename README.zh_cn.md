@@ -130,10 +130,10 @@ OP 输入 **`/aste settings`**，点击 **Apple Enchant**。单独安装本模�
 
 此功能迁移物品身份，不代表 26.3 的模组 JAR 可以运行于旧版 Minecraft。
 
-### 许可与链接
+</details>
+
+## 许可与链接
 
 **All Rights Reserved（保留所有权利）。** 可以自由加入任何整合包，也可以分享官方下载页面。允许个人使用的修改；其他形式的再分发，或在公开项目中复用代码、素材，需获得许可。
 
 [官网](https://www.aste2d.com) · [Modrinth](https://modrinth.com/datapack/apple-enchant) · [源码与问题反馈](https://github.com/aste2d/apple-enchant) · [支持开发](https://afdian.com/a/aste2d/plan)
-
-</details>
