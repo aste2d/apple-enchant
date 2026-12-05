@@ -74,28 +74,28 @@ Recovering experience gives players another choice about how to use an enchanted
 <details>
 <summary>Installation, settings and technical details</summary>
 
-These details describe **Apple Enchant 1.3.0**, with native Forge / NeoForge support in **1.3.1**. Older datapack releases can use different recipes; check the release for your Minecraft version. The gameplay above uses the current default settings, which server operators can change.
+These details describe the 1.3.x gameplay. **1.3.2** brings the full mod and fixed-rule datapack to Minecraft **1.20.5–1.21.3**. The gameplay above uses the current defaults, which server operators can change in the mod edition.
 
 ### Minecraft compatibility
 
 | Edition | Supported releases |
 | --- | --- |
-| Full Fabric / Quilt mod | 1.21.4–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
-| Full Forge / NeoForge mod (1.3.1) | Same releases as above |
-| Standalone datapack | 1.21.2–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
+| Full Fabric / Quilt / NeoForge mod | 1.20.5–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
+| Full Forge mod | Same releases, except 1.20.5 and 1.21.2 (no official Forge release) |
+| Standalone datapack | 1.20.5–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
 
-Choose the file tagged for your Minecraft version. Full feature parity is not provided on 1.20.5–1.21.1: those releases lack the independent item-model component needed by this datapack design. The full mod has not been ported to 1.21.2–1.21.3. Older downloads remain available, but are not labeled 1.3.0. See the [compatibility test record](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md).
+Choose the file tagged for your Minecraft version. In the **1.20.5–1.21.1 datapack only**, the special apple retains its enchanted glistering-melon appearance and can still be used for brewing. Full mods prevent that brewing use, including on these older versions. See the [compatibility test record](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md).
 
 ### Editions and installation
 
 | | Mod edition | Datapack edition |
 | --- | --- | --- |
-| Installation | Dedicated Fabric, Quilt, Forge or NeoForge server; Fabric API is required for Fabric / Quilt. Java 21 for 1.21.x, Java 25 for 26.x | Install the matching release in the world's `datapacks` folder |
+| Installation | Dedicated Fabric, Quilt, Forge or NeoForge server; Fabric API is required for Fabric / Quilt. Java 21 for 1.20.5–1.21.x, Java 25 for 26.x | Install the matching release in the world's `datapacks` folder |
 | Configuration | In-game settings for OPs | Fixed rules; no settings menu |
 | Item appearance | Custom 16×16 texture through an optional server resource pack | Enchanted vanilla glistering melon appearance |
 | Client requirements | No client mod required | No client mod or resource pack required |
 
-Download from [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). Use one edition at a time. Put the mod JAR in the server's `mods` folder and restart. For Forge / NeoForge, use the [native 1.3.1 release](https://github.com/aste2d/apple-enchant/releases/tag/v1.3.1-native) for full settings, custom textures and item migration. Older 1.3.0 Forge / NeoForge packages are fixed-rule datapack wrappers.
+Download the [1.20.5–1.21.3 update from GitHub](https://github.com/aste2d/apple-enchant/releases/tag/v1.3.2-legacy); Modrinth synchronization is handled separately. Other releases are on [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). Use one edition at a time. Put the mod JAR in the server's `mods` folder and restart. Forge / NeoForge 1.3.1 and 1.3.2 are full native mods with settings, custom textures and item migration. Older 1.3.0 Forge / NeoForge packages are fixed-rule datapack wrappers.
 
 The mod includes resource-pack support. Players who accept the pack see the custom apple; players who decline it see an enchanted glistering melon slice. Its gameplay remains the same.
 

@@ -9,7 +9,7 @@ import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGETS = {'1.21.2':57, '1.21.3':57, '1.21.4':61, '1.21.5':71,
+TARGETS = {'1.20.5':41, '1.20.6':41, '1.21':48, '1.21.1':48, '1.21.2':57, '1.21.3':57, '1.21.4':61, '1.21.5':71,
            '1.21.6':80, '1.21.7':81, '1.21.8':81, '1.21.9':88,
            '1.21.10':88, '1.21.11':94, '26.1':101, '26.1.1':101,
            '26.1.2':101, '26.2':107, '26.3':121}
@@ -33,6 +33,16 @@ def transform(value, fmt):
         if 'on_pass' in out:out['modifier']=out.pop('on_pass')
     if fmt<121 and out.get('type')=='minecraft:entity_properties':
         out['condition']=out.pop('type')
+    if fmt<57:
+        if 'minecraft:consumable' in out:
+            effects=out.pop('minecraft:consumable')['on_consume_effects'][0]['effects']
+            out['minecraft:food']['effects']=[{'effect':e,'probability':1.0} for e in effects]
+        out.pop('minecraft:item_model',None)
+        if out.get('id')=='minecraft:poisonous_potato':out['id']='minecraft:glistering_melon_slice'
+        if isinstance(out.get('ingredient'),str):out['ingredient']={'item':out['ingredient']}
+    if fmt<61 and isinstance(out.get('minecraft:item_model'),str):
+        namespace,model=out['minecraft:item_model'].split(':',1)
+        if not model.startswith('item/'):out['minecraft:item_model']=namespace+':item/'+model
     if fmt<71:
         out=text_legacy(out)
         for key in ['minecraft:custom_name','minecraft:item_name']:
@@ -72,6 +82,18 @@ def _build(game):
             body=body.replace(f'item modify entity @s {group}.* aste:apple_enchant/migrate',
                 '\n'.join(f'item modify entity @s {group}.{i} aste:apple_enchant/migrate' for i in range(count)))
         migration.write_text(body)
+    if fmt<57:
+        # Old datapacks already use melon carriers; do not create a self-migrating loop.
+        for relative in ['advancement/apple_enchant/internal/legacy_item.json',
+                         'item_modifier/apple_enchant/migrate.json','function/apple_enchant/migrate.mcfunction']:
+            (dest/'data/aste'/relative).unlink()
+    if fmt<48:
+        for namespace in (dest/'data').iterdir():
+            for singular in ['advancement','recipe','function','predicate','item_modifier']:
+                folder=namespace/singular
+                if folder.exists():folder.rename(folder.with_name(singular+'s'))
+            folder=namespace/'tags/function'
+            if folder.exists():folder.rename(folder.with_name('functions'))
     release=ROOT/'build/releases'/f'apple-enchant-1.3.0+{game}-datapack.zip'
     release.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(release,'w',zipfile.ZIP_DEFLATED) as z:

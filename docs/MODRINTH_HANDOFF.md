@@ -23,3 +23,16 @@ Publish each JAR only for its listed loader and exact Minecraft release. These a
 Keep the current 1.3.0 Fabric / Quilt and datapack releases. Older Forge / NeoForge 1.3.0 wrappers should be clearly identified as legacy so users choose the new native release. Do not relabel a wrapper as a native mod or change an old file's compatibility tags to imply new functionality.
 
 Read back the published versions, tags, descriptions and file hashes. `docs/native-compatibility-results.json` records the validation performed before the GitHub release.
+
+## 1.3.2: previously missing older versions
+
+Publish the 22 files from GitHub release `v1.3.2-legacy` using `docs/release-manifest-1.3.2.json`. This fills Minecraft 1.20.5–1.21.3 with current gameplay instead of the old 1.0.x downloads. The JARs are full mods with settings, native item identity, optional texture packs and item migration, not datapack wrappers.
+
+- Fabric / Quilt: six files; require the matching Fabric API. Client installation is not required.
+- NeoForge: six files; no Fabric API dependency.
+- Forge: four files. Do not tag 1.20.5 or 1.21.2; official Forge does not exist for them.
+- Datapack: six files, fixed settings. For 1.20.5–1.21.1, explicitly state that the enchanted glistering-melon appearance is preserved and the special apple can still be brewed. The author approved that tradeoff. Full mods prevent this brewing use.
+
+Prefer these files when filtering downloads for the corresponding older Minecraft versions; keep historical downloads unchanged. Do not relabel old 1.0.x wrappers. Other 1.21.4+ releases remain unchanged. Match SHA-512 checksums after upload and check that the version-filtered download page offers 1.3.2.
+
+The four READMEs currently link directly to the GitHub backport release while Modrinth sync is pending. Once all files are published and verified, remove that temporary synchronization wording; keep the specific edition limitation above.

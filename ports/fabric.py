@@ -1,5 +1,7 @@
 """Build isolated Fabric source ports. Compile success is not acceptance."""
 import json
+import os
+import legacy
 from pathlib import Path
 import shutil
 import subprocess
@@ -7,6 +9,12 @@ import sys
 from datapack import ROOT, TARGETS, transform
 
 DEPS={
+ '1.20.5':('0.97.8+1.20.5','0.8.0-beta.7+1.20.5'),
+ '1.20.6':('0.100.8+1.20.6','0.8.5+1.20.6'),
+ '1.21':('0.102.0+1.21','0.9.9+1.21'),
+ '1.21.1':('0.116.19+1.21.1','0.9.19+1.21.1'),
+ '1.21.2':('0.106.1+1.21.2','0.10.0+1.21.2'),
+ '1.21.3':('0.114.1+1.21.3','0.10.2+1.21.3'),
  '1.21.4':('0.119.4+1.21.4','0.11.8+1.21.4'),
  '1.21.5':('0.128.2+1.21.5','0.12.6+1.21.5'),
  '1.21.6':('0.128.2+1.21.6','0.13.3+1.21.6'),
@@ -83,6 +91,8 @@ abstract class AppleBrewingMixin {
  }
 }
 '''
+        s=legacy.source(p.name,s,fmt)
+        if game=='1.21.2':s=s.replace('hasMainPack(context)', 'hasMainPack(context.getPlayer())')
         p.write_text(s)
     res=target/'src/main/resources'
     for p in res.rglob('*.json'):
@@ -95,9 +105,11 @@ abstract class AppleBrewingMixin {
         if p.name=='root.json' and fmt<71 and 'display' in data:
             data['display']['background']='minecraft:textures/block/moss_block.png'
         p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    legacy.resources(res,fmt)
     patches=ROOT/'ports/patches'/game
     if patches.exists():
         for patch in sorted(patches.glob('*.patch')):subprocess.run(['git','apply','--no-index',str(patch)],cwd=target,check=True)
+    if os.getenv('APPLE_GENERATE_ONLY')=='1':return
     subprocess.run(['./gradlew','build','--console=plain','--no-daemon','--max-workers=2'],cwd=target,check=True)
 
 if __name__=='__main__':build(sys.argv[1])

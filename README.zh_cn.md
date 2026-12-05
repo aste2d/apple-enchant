@@ -74,28 +74,28 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 <details>
 <summary>安装、设置与技术说明</summary>
 
-以下技术说明适用于 **Apple Enchant 1.3.0**；完整 Forge / NeoForge 支持由 **1.3.1** 提供。早期数据包可能使用不同配方，请查看对应游戏版本的发布说明。上方介绍的是当前默认玩法，服务器管理员可以调整。
+以下技术说明介绍 1.3.x 的玩法。**1.3.2** 为 Minecraft **1.20.5–1.21.3** 补充了完整模组和固定玩法数据包。上方介绍的是当前默认玩法，服务器管理员可以在模组版中调整。
 
 ### Minecraft 兼容范围
 
 | 版本类型 | 支持的正式版 |
 | --- | --- |
-| 完整 Fabric / Quilt 模组 | 1.21.4–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
-| 完整 Forge / NeoForge 模组（1.3.1） | 与上方相同 |
-| 独立数据包 | 1.21.2–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| 完整 Fabric / Quilt / NeoForge 模组 | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| 完整 Forge 模组 | 同上，但不含 1.20.5 和 1.21.2（Forge 官方未发布对应版本） |
+| 独立数据包 | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 
-请选择标注了对应 Minecraft 版本的文件。1.20.5–1.21.1 缺少本数据包方案所需的独立物品模型组件，目前无法保持完整功能；1.21.2–1.21.3 尚未移植完整模组。旧下载仍保留，但不会改标为 1.3.0。[兼容测试记录](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md)。
+请选择标注了对应 Minecraft 版本的文件。仅 **1.20.5–1.21.1 数据包版**的破碎金苹果保留附魔闪烁西瓜片外观，且仍可用于酿造；完整模组版在这些旧版本上也会禁止此用途。[兼容测试记录](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md)。
 
 ### 版本与安装
 
 | | 模组版 | 数据包版 |
 | --- | --- | --- |
-| 安装位置 | Fabric、Quilt、Forge 或 NeoForge 独立服务器；Fabric / Quilt 需 Fabric API。1.21.x 使用 Java 21，26.x 使用 Java 25 | 将对应版本放入存档的 `datapacks` 文件夹 |
+| 安装位置 | Fabric、Quilt、Forge 或 NeoForge 独立服务器；Fabric / Quilt 需 Fabric API。1.20.5–1.21.x 使用 Java 21，26.x 使用 Java 25 | 将对应版本放入存档的 `datapacks` 文件夹 |
 | 自定义设置 | OP 可使用游戏内设置 | 固定规则，不提供设置菜单 |
 | 物品外观 | 通过可选的服务器资源包显示自定义 16×16 材质 | 带附魔光效的原版闪烁西瓜片 |
 | 客户端要求 | 不需要安装客户端模组 | 不需要客户端模组或资源包 |
 
-在 [Modrinth](https://modrinth.com/datapack/apple-enchant/versions) 下载匹配的版本。同一存档只使用其中一种版本。模组 JAR 放入服务器的 `mods` 文件夹后重启即可。Forge / NeoForge 请使用[原生 1.3.1 版](https://github.com/aste2d/apple-enchant/releases/tag/v1.3.1-native)，包含完整设置、自定义材质和物品迁移。旧的 Forge / NeoForge 1.3.0 文件是固定玩法的数据包封装。
+1.20.5–1.21.3 的更新可先从 [GitHub 下载](https://github.com/aste2d/apple-enchant/releases/tag/v1.3.2-legacy)，Modrinth 将另行同步。其他版本可在 [Modrinth](https://modrinth.com/datapack/apple-enchant/versions) 下载。同一存档只使用其中一种版本。模组 JAR 放入服务器的 `mods` 文件夹后重启即可。Forge / NeoForge 1.3.1 和 1.3.2 是包含完整设置、自定义材质和物品迁移的原生模组；旧的 1.3.0 文件是固定玩法的数据包封装。
 
 模组已包含资源包支持。接受服务器资源包时显示自定义苹果；拒绝时显示带附魔光效的闪烁西瓜片，物品功能相同。
 

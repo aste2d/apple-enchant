@@ -18,15 +18,20 @@ module.exports=async({bot,cmd,check,wait,chats})=>{
   await cmd('aste apple_set xp -1');assert(config().xp==='25','negative_xp_rejected');
   await cmd('aste apple_set speed impossible');assert(config().speed==='fast','invalid_speed_rejected');
   for(const [key,value] of [['xp','1395'],['levels','0'],['speed','normal'],['ritual','true']])await cmd(`aste apple_set ${key} ${value}`);
+  async function cookingSetting(key,value) {
+    const start=chats.length;await cmd(`aste apple_set ${key} ${value}`);
+    for(let i=0;i<100&&!chats.slice(start).some(s=>s.includes('[Directory]'));i++)await wait(100);
+    assert(chats.slice(start).some(s=>s.includes('[Directory]')),'recipe_reload_finished_'+key);
+  }
   for(const station of ['furnace','smoker','blast_furnace']){
     for(const [suffix,value] of [['_output','minecraft:diamond'],['_time','40'],['_xp','17'],['','false'],['','true']]){
-      await cmd(`aste apple_set ${station}${suffix} ${value}`);await wait(700);
+      await cookingSetting(station+suffix,value);
       assert(config()[station+suffix]===value,'setting_'+station+suffix+'_'+value);
     }
-    const recipe=JSON.parse(fs.readFileSync(path.join('world/datapacks/aste-apple-recipes/data/aste/recipe',`apple_${station}.json`)));
+    const recipe=JSON.parse(fs.readFileSync(path.join('world/datapacks/aste-apple-recipes/data/aste/'+(bot.registry.version['<']('1.21')?'recipes':'recipe'),`apple_${station}.json`)));
     assert(recipe.result.id==='minecraft:diamond'&&recipe.experience===17,'custom_recipe_'+station);
     for(const [suffix,value] of [['_output',station==='furnace'?'gold_nugget':station==='smoker'?'apple':'shattered'],['_time',station==='blast_furnace'?'200':'600'],['_xp',station==='blast_furnace'?'395':'1395']]){
-      await cmd(`aste apple_set ${station}${suffix} ${value}`);await wait(700);
+      await cookingSetting(station+suffix,value);
     }
   }
   await cmd('clear @s');
@@ -41,7 +46,7 @@ module.exports=async({bot,cmd,check,wait,chats})=>{
   await cmd('give @s glistering_melon_slice');
   await check('execute if items entity @s hotbar.* minecraft:glistering_melon_slice','ordinary_melon_unchanged');
   await cmd('give @s aste:shattered_golden_apple'); // Chat hover must remain vanilla-compatible.
-  const item=bot.inventory.items().find(i=>i.name==='poisonous_potato');
+  const item=bot.inventory.items().find(i=>i.name===(bot.registry.version['<']('1.21.2')?'glistering_melon_slice':'poisonous_potato'));
   assert(item,'migrated_wire_identity');
   await bot.equip(item,'hand');await wait(300);
   await check('execute if items entity @s weapon.mainhand aste:shattered_golden_apple','inventory_click_preserves_native_identity');
@@ -51,7 +56,7 @@ module.exports=async({bot,cmd,check,wait,chats})=>{
   visitor._client.on('packet',(data,meta)=>{if(meta.name==='resource_pack_send'||meta.name==='add_resource_pack')visitor._client.write('resource_pack_receive',{uuid:data.uuid,result:1})});
   let rejected=false;visitor.on('messagestr',s=>{console.log('VISITOR_MESSAGE',s);if(/Unknown|incomplete|permission|Incorrect argument/i.test(s))rejected=true});
   await new Promise((resolve,reject)=>{visitor.once('spawn',resolve);visitor.once('error',reject);visitor.once('kicked',reject)});
-  visitor._client.write('player_loaded',{});await wait(300);
+  if(visitor.registry.version['>=']('1.21.4'))visitor._client.write('player_loaded',{});await wait(300);
   visitor.chat('/aste apple_set xp 1');
   for(let i=0;i<20&&!rejected;i++)await wait(100);
   assert(rejected&&config().xp==='1395','non_op_edit_rejected');

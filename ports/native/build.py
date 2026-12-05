@@ -13,7 +13,7 @@ def build(game,loader):
     shutil.copytree(source/'java/uk/aste/apple',src,dirs_exist_ok=True)
     for p in HERE.rglob('*.java'):
         dest=src/p.relative_to(HERE);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
-    legacy=game.startswith('1.');ident='ResourceLocation' if game in ['1.21.4','1.21.5','1.21.6','1.21.7','1.21.8','1.21.9','1.21.10'] else 'Identifier'
+    legacy=game.startswith('1.');ident='ResourceLocation' if game in ['1.20.5','1.20.6','1.21','1.21.1','1.21.2','1.21.3','1.21.4','1.21.5','1.21.6','1.21.7','1.21.8','1.21.9','1.21.10'] else 'Identifier'
     # Keep shared gameplay/menu code and replace loader wiring only.
     p=src/'AppleEnchant.java';s=p.read_text()
     s=re.sub(r'^import net.fabricmc.*;\n','',s,flags=re.M).replace(' implements ModInitializer','')
@@ -42,6 +42,8 @@ def build(game,loader):
     bus=('context.getModEventBus().addListener(this::register);' if oldbus else 'RegisterEvent.getBus(context.getModBusGroup()).addListener(this::register);') if forge else 'bus.addListener(this::register);'
     modlist='isLoaded(id)' if forge and not legacy else 'get().isLoaded(id)'
     entry=f'package uk.aste.apple;\nimport {fml}.common.Mod;\nimport {ns}.registries.RegisterEvent;\nimport net.minecraft.core.registries.Registries;\n@Mod("apple_enchant")\npublic final class NativeEntry {{\n public NativeEntry({ctx}) {{ {bus} AppleEnchant.initialize(); }}\n public static boolean isLoaded(String id) {{ return {fml}.ModList.{modlist}; }}\n private void register(RegisterEvent event) {{event.register(Registries.ITEM, ShatteredAppleItem.ID, ShatteredAppleItem::create);}}\n}}\n'
+    if forge and game in ['1.20.5','1.20.6','1.21']:
+        entry=entry.replace('NativeEntry('+ctx+')','NativeEntry()').replace('context.getModEventBus()',fml+'.javafmlmod.FMLJavaModLoadingContext.get().getModEventBus()')
     (src/'NativeEntry.java').write_text(entry)
     vanilla=next((LAB/('quilt-'+game)/'versions'/game).glob('*.jar'))
     with zipfile.ZipFile(vanilla) as z:
@@ -51,8 +53,8 @@ def build(game,loader):
         s=p.read_text().replace('Identifier',ident).replace('@RESOURCE_FORMAT@',str(rformat))
         if legacy:
             s=s.replace('stack.typeHolder()', 'stack.getItem().builtInRegistryHolder()')
-        if game in ['1.21.4','1.21.5']:s=s.replace('p.level()', 'p.serverLevel()')
-        if p.name=='NativeStackCodecMixin.java' and game=='1.21.4':
+        if game in ['1.20.5','1.20.6','1.21','1.21.1','1.21.2','1.21.3','1.21.4','1.21.5']:s=s.replace('p.level()', 'p.serverLevel()')
+        if p.name=='NativeStackCodecMixin.java' and game in ['1.20.5','1.20.6','1.21','1.21.1','1.21.2','1.21.3','1.21.4']:
             s=s.replace('import org.spongepowered.asm.mixin.Mixin;','import org.spongepowered.asm.mixin.*;\nimport org.spongepowered.asm.mixin.injection.callback.CallbackInfo;')
             s=s.replace('abstract class NativeStackCodecMixin {','abstract class NativeStackCodecMixin {\n @Shadow @Final @Mutable public static StreamCodec<RegistryFriendlyByteBuf,ItemStack> OPTIONAL_STREAM_CODEC;')
             a=s.index('    @Inject(');b=s.index('        cir.setReturnValue(',a)
@@ -63,14 +65,16 @@ def build(game,loader):
             s=s.replace('cir.setReturnValue(new StreamCodec<>() {','OPTIONAL_STREAM_CODEC=new StreamCodec<>() {').replace('        });','        };')
         if p.name=='NativeHoverMixin.java' and legacy:
             s=s.replace('ItemStackTemplate','ItemStack').replace('ItemStack.fromNonEmptyStack(NativeItems.wire(item.create()))','NativeItems.wire(item)')
-            if game=='1.21.4':s=s.replace('HoverEvent.ShowItem.class','HoverEvent.ItemStackInfo.class').replace('method="<init>"','method="<init>(Lnet/minecraft/world/item/ItemStack;)V"')
+            if game in ['1.20.5','1.20.6','1.21','1.21.1','1.21.2','1.21.3','1.21.4']:s=s.replace('HoverEvent.ShowItem.class','HoverEvent.ItemStackInfo.class').replace('method="<init>"','method="<init>(Lnet/minecraft/world/item/ItemStack;)V"')
         if p.name=='NativeTemplateMixin.java' and 'net/minecraft/world/item/ItemStackTemplate.class' not in names:p.unlink();continue
         if p.name=='NativeHashMixin.java' and 'net/minecraft/network/HashedStack.class' not in names:p.unlink();continue
+        from legacy import native_source
+        s=native_source(p.name,s,fmt)
         p.write_text(s)
     shutil.copytree(source/'resources',out,dirs_exist_ok=True)
     for p in [out/'fabric.mod.json',out/'aste.apple.mixins.json']:p.unlink(missing_ok=True)
     mixins=[p.stem for p in (src/'mixin').glob('*.java')]
-    (out/'apple.native.mixins.json').write_text(json.dumps(dict(required=True,minVersion='0.8',package='uk.aste.apple.mixin',compatibilityLevel='JAVA_21',mixins=sorted(mixins),injectors={'defaultRequire':1})))
+    (out/'apple.native.mixins.json').write_text(json.dumps(dict(required=True,minVersion='0.8',package='uk.aste.apple.mixin',compatibilityLevel=('JAVA_17' if forge and game=='1.20.6' else 'JAVA_21'),mixins=sorted(mixins),injectors={'defaultRequire':1})))
     meta=out/'META-INF';meta.mkdir(exist_ok=True)
     (meta/'MANIFEST.MF').write_bytes(b'Manifest-Version: 1.0\r\nMixinConfigs: apple.native.mixins.json\r\n\r\n')
     toml=f'modLoader="javafml"\nloaderVersion="[1,)"\nlicense="All Rights Reserved"\n[[mods]]\nmodId="apple_enchant"\nversion="1.3.1+{game}"\ndisplayName="Apple Enchant"\nauthors="aste"\nlogoFile="apple-enchant.png"\n'

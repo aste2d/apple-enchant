@@ -4,12 +4,13 @@ Validated on 2026-12-06. Only tagged releases are supported; snapshots are not i
 
 | Edition | Minecraft releases | Validation |
 | --- | --- | --- |
-| Full Fabric mod | 1.21.4–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Compiled for each release; dedicated server startup, generated recipes, three cooking outputs and reload |
-| Full Quilt mod | Same 13 releases | Dedicated server startup, three cooking outputs and reload with the matching Fabric API |
-| Full Forge / NeoForge mod (1.3.1) | Same 13 releases | 26 native builds; each loader started separately for every release, three cooking outputs and reload |
-| Standalone datapack | 1.21.2–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | All 15 vanilla dedicated servers: load, three cooking outputs and reload |
+| Full Fabric / Quilt / NeoForge mod | 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release build, dedicated-server startup, three cooking outputs and reload |
+| Full Forge mod | Same releases except 1.20.5 and 1.21.2 | Those two Minecraft versions have no official Forge release |
+| Standalone datapack | 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release vanilla server load, three cooking outputs and reload |
 
-Forge / NeoForge **1.3.1** is a native implementation with the full settings, optional custom-texture resource pack and persistent migration. The older 1.3.0 Forge / NeoForge files were fixed-rule datapack wrappers; they remain historical downloads. Fabric / Quilt and standalone datapack releases remain at 1.3.0.
+**1.3.2** supplies the previously missing 1.20.5–1.21.3 full mods and updates their datapacks. For 1.21.4 and later, the full Fabric / Quilt mod and datapack remain 1.3.0; native Forge / NeoForge remains 1.3.1. These editions have the same 1.3.x gameplay features. Older Forge / NeoForge 1.3.0 packages were fixed-rule datapack wrappers, not full mods.
+
+The **1.20.5–1.21.1 datapack** deliberately retains the enchanted glistering-melon appearance and its vanilla brewing use, as approved by the author. The full mod has a registered server-side item and prevents that brewing use on every supported version. A datapack limitation is not a limitation of the full mod.
 
 Player-interaction checks additionally covered enchanting, exact XP cost and recovery, action-earned advancements, and consuming the special apple without its carrier's poison:
 
@@ -21,8 +22,8 @@ These are representative gameplay checks, not a claim that every client interact
 
 ## Limits
 
-- No 1.3.0 release is tagged for Minecraft 1.20.5–1.21.1. Those versions lack the independent item-model component used to keep vanilla melon appearance while disabling melon brewing in this datapack design.
-- The full mod is not ported to 1.21.2–1.21.3; use the standalone datapack there.
+- Minecraft versions before 1.20.5 are not covered by this release.
+- Forge has no official 1.20.5 or 1.21.2 build. NeoForge, Fabric, Quilt and datapack alternatives are available for both.
 - Dedicated servers are the tested mod environment. Client installation is unnecessary.
 - Existing world upgrades and historical-item migration require a backup; this matrix does not test every combination of other mods.
 
@@ -50,3 +51,15 @@ Additional interaction tests passed on Forge 1.21.4 and NeoForge 26.1:
 A real Minecraft 26.3 client also joined the NeoForge server, accepted the resource pack, and displayed all three cooking menus and native-item hover previews. The client used only visual/capture helpers, including AppleSkin, Iris/BSL and dark UI; it did not install Apple Enchant.
 
 These representative client checks do not claim every client interaction was replayed on all 26 builds. See [native results](native-compatibility-results.json), [release checksums](release-manifest-1.3.1.json), and [native build instructions](../ports/native/README.md).
+
+## 1.3.2 legacy-version verification
+
+The six added Minecraft releases are 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2 and 1.21.3. They produce 22 downloadable files: six shared Fabric / Quilt mods, four Forge mods, six NeoForge mods and six standalone datapacks.
+
+All 28 available loader/version combinations passed startup, the three default cooking outputs and reload. Every Fabric, Quilt and datapack combination also passed the vanilla-protocol enchanting, exact XP spending/recovery, action-earned advancement and special-apple consumption checks. Extended native checks passed on Forge 1.20.6, 1.21 and 1.21.3, and NeoForge 1.21.3; these include settings, migration, resource-pack HTTP/hash validation and non-OP permissions.
+
+The generated Fabric packs were inspected for each release: pack formats 32, 34 and 42, the correct old-style model paths/overrides, and the approved texture bytes. The native ports use matching old-style resource-pack models. The test client's stale recipe serializer IDs, food-effect codecs and 1.21.3 custom-model-data codec were corrected against vanilla bytecode; these corrections belong to the test harness, not the shipped mod.
+
+No claim is made that every mod combination or visual client has been tested. See [legacy results](legacy-compatibility-results.json) and [1.3.2 files and hashes](release-manifest-1.3.2.json).
+
+Build the individual ports with the existing scripts, run `ports/native_acceptance.py` against isolated loader caches, then run `python3 ports/backport_release.py /path/to/legacy-tests`. Promotion refuses failed checks and changed mod artifacts; it updates release metadata and the current license text, preserving the tested compiled classes and gameplay resources.

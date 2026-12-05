@@ -1,0 +1,332 @@
+[
+  {
+    "game": "1.20.5",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.5",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.5",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.20.5",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.6",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.6",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.6",
+    "mode": "forge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.20.6",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.20.6",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21",
+    "mode": "forge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.21",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.1",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.1",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.1",
+    "mode": "forge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.21.1",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.21.1",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.2",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.2",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.2",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    }
+  },
+  {
+    "game": "1.21.2",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.3",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.3",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.3",
+    "mode": "forge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.3",
+    "mode": "neoforge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  },
+  {
+    "game": "1.21.3",
+    "mode": "datapack",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true
+  }
+]

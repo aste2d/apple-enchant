@@ -109,7 +109,7 @@ def test(arg):
             for x in range(3): command(f'data get block {x} 100 0')
             if os.getenv('APPLE_GAMEPLAY')=='1':
                 with (world/'gameplay.log').open('w') as botlog:
-                    subprocess.run(['/Applications/ChatGPT.app/Contents/Resources/node',str(ROOT/'ports/gameplay.cjs'),game,str(port)],cwd=world,stdout=botlog,stderr=subprocess.STDOUT,timeout=75)
+                    subprocess.run(['/Applications/ChatGPT.app/Contents/Resources/node',str(ROOT/'ports/gameplay.cjs'),game,str(port)],cwd=world,stdout=botlog,stderr=subprocess.STDOUT,timeout=145 if os.getenv('APPLE_NATIVE_EXTENDED')=='1' else 75)
             command('datapack list enabled'); command('reload')
             time.sleep(3)
         except Exception as e: print(game,str(e),flush=True)
@@ -122,6 +122,7 @@ def test(arg):
     errors=[x for x in content.splitlines() if '/ERROR' in x or 'Failed to load' in x or 'Couldn\'t load' in x]
     result={'game':game,'mode':mode,'startup':'Done (' in content,'errors':errors,
             'cooking_outputs':{name:('id: "minecraft:'+name+'"') in content for name in ['gold_nugget','apple','poisonous_potato']},'log':str(log)}
+    if TARGETS[game]<57:result['cooking_outputs']['poisonous_potato'] |= 'id: \"minecraft:glistering_melon_slice\"' in content
     result['cooking_outputs']['poisonous_potato'] |= 'id: "aste:shattered_golden_apple"' in content
     if os.getenv('APPLE_GAMEPLAY')=='1' and (world/'gameplay.log').exists():result['gameplay']='APPLE_GAMEPLAY_PASS' in (world/'gameplay.log').read_text(errors='replace')
     (world/'result.json').write_text(json.dumps(result,indent=2))
