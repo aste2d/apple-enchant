@@ -29,6 +29,15 @@ final class AppleMenu {
         line(row);
     }
     static void show(ServerPlayer p,int page){new AppleMenu(p).page(page);}
+    static void migrationNotice(ServerPlayer p) {
+        var menu=new AppleMenu(p);
+        menu.line(Component.literal(menu.t(
+            "World-wide item migration enabled. Stored items migrate when loaded or accessed.",
+            "已启用全存档物品迁移。储存中的物品将在载入或访问时转换。",
+            "已啟用全存檔物品遷移。儲存中的物品將在載入或存取時轉換。",
+            "ワールド全体のアイテム移行を有効にしました。保存されたアイテムは読み込み時に変換されます。"
+        )).withStyle(ChatFormatting.GRAY));
+    }
     void page(int page){
         // Match the /aste settings directory when opening or redrawing a page.
         line(Component.literal("\n".repeat(20)));
@@ -48,6 +57,15 @@ final class AppleMenu {
                 numeric(t("Cook time (ticks)","加工时长（刻）","加工時長（刻）","加工時間（ティック）"),k+"_time");
                 numeric(t("XP returned (points)","返还经验点","返還經驗點","回収経験値"),k+"_xp");
             }
+        }
+        if(page==2) {
+            line(Component.empty());
+            line(button(t("Migrate datapack item","迁移数据包物品","遷移資料包物品","データパックのアイテムを移行"),"/aste apple_migrate",false,false)
+                .withStyle(style -> style.withHoverEvent(new HoverEvent.ShowText(Component.literal(t(
+                    "Convert legacy Apple Enchant items throughout this world. Includes containers, nested storage, drops and offline inventories as they load. Ordinary items are unchanged.",
+                    "转换本存档中的旧版 Apple Enchant 物品。容器、嵌套储物、掉落物与离线玩家物品会在载入或访问时迁移，普通物品不受影响。",
+                    "轉換本存檔中的舊版 Apple Enchant 物品。容器、巢狀儲物、掉落物與離線玩家物品會在載入或存取時遷移，普通物品不受影響。",
+                    "このワールドの旧 Apple Enchant アイテムを変換します。コンテナ、入れ子の収納、ドロップ、オフラインプレイヤーの所持品も読み込み時に移行します。通常のアイテムは変更しません。"))))));
         }
         line(button(page==1?"2/2 ▶":"◀ 1/2",MENU+(3-page),false,false).append("  ").append(button(t("Directory","目录","目錄","一覧"),"/aste settings",false,false)));
     }

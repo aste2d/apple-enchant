@@ -1,11 +1,11 @@
 {
-  "id": "minecraft:glistering_melon_slice",
+  "id": "aste:shattered_golden_apple",
   "components": {
     "minecraft:custom_name": {
       "translate": "item.aste.shattered_golden_apple",
       "fallback": "Shattered Golden Apple",
       "color": "light_purple",
-      "italic": false
+      "italic": true
     },
     "minecraft:food": {
       "nutrition": 4,
@@ -64,15 +64,6 @@
     "minecraft:custom_data": {
       "aste_shattered_apple": true
     },
-    "minecraft:item_model": "minecraft:player_head",
-    "minecraft:profile": {
-      "properties": [
-        {
-          "name": "textures",
-          "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjQxNDY3MzUxMSwKICAicHJvZmlsZUlkIiA6ICJlNzM4MTYzZTYwM2M0MTFkOTg4MzNiYzkyZTI4Y2IyYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJYZW5va3JhdGVzUml0dmEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDI1YTI5YTM1NDNjOTdmNWI4MmI4Mzk5YzM2YjU3NmVjODRhYmI2NTVkYTYxMWM3YTE2MjEyZjZmZDVlYWIwOCIKICAgIH0KICB9Cn0=",
-          "signature": "MtWwWelMJ/6G1fwICJXe2IfUzOY1qfKX19d1kU47UQutOBffQAWmTIKr1o/wxAdUx+Cklap8lkx7Q7BYrXKFiX3/qnBR6vAwEqtqpZbiT4PVgBZsAyc5uJ16HhcAPuCMdE4f4pDtVZTgTaXu5NWSGW59Kf73/cYcCboi1ZeqX+whltHRElhl1EE+H7ceAjMkx9WH6QhRV9wkXPweJ5Id5iQMG0vi+uuoRozSOrFUqbImKYUHfpRrLj/Jzx/foz5hnbcKFFF04F/8I/emwOllxPq/i8abfqXTJ3MreDmBrQVuZ6c7IYfIkVJvx9syt2aLVlU4qTWMMRT6k78bZIFa4wx0GbXAMKIez4D68SJzlrNsyRoZ3sNi59Wevd/vh1vobVN8X6Tk7RicHDAjm6FR6oZHl+qt/woYsErC4nDKf94Epnb2xEs3vCKoDi90BBh9O2KOuBDJqbXKuOvZ9o40KoFsFlmW3QMw7fprPnzAlZZuBps4nA4bEDFEv89GEui5T5aWId6D2IYJ84yz05cU1A2XPs60zySwLUVohhEFYd0ftwJDpUWfd2KIJmQCioEhxEBg0bj5atcLohAv/DRua/LUW1VDlSdCEtH9t9MAGDbOJmZ/em1m57dLrJ6lThUs7haZfk1OZcLdhWnx3/eFfNvMC+br5MXnZIrbCn2RkF8="
-        }
-      ]
-    }
+    "minecraft:item_model": "aste:shattered_golden_apple"
   }
 }

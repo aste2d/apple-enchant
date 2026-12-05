@@ -33,12 +33,16 @@ public final class AppleEnchant implements ModInitializer {
     static Path configFile, pack;
     static JsonObject shattered;
     public void onInitialize(){
+        ShatteredAppleItem.register();
+        AppleResources.initialize();
         try(var r=new InputStreamReader(Objects.requireNonNull(getClass().getResourceAsStream("/shattered.json")),java.nio.charset.StandardCharsets.UTF_8)){
             shattered=JsonParser.parseReader(r).getAsJsonObject();
         }catch(IOException e){throw new UncheckedIOException(e);}
         ServerLifecycleEvents.SERVER_STARTING.register(AppleEnchant::load);
+        ServerLifecycleEvents.SERVER_STOPPED.register(s -> ShatteredAppleItem.migrationEnabled = false);
         ServerLifecycleEvents.SERVER_STARTED.register(s->{if(recipesChanged || !s.getPackRepository().getSelectedIds().contains("file/aste-apple-recipes"))reload(s,null,null);});
         ServerTickEvents.END_SERVER_TICK.register(s->{
+
             if(!enabled("ritual")){progress.clear();return;}
             for(var p:s.getPlayerList().getPlayers()) tick(p);
         });
@@ -53,6 +57,9 @@ public final class AppleEnchant implements ModInitializer {
             if (!net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("kqc")) {
                 settings.executes(c -> menu(c.getSource(), 1));
             }
+            d.register(literal("aste").then(literal("apple_migrate")
+                .requires(source -> source.getEntity() instanceof ServerPlayer player ? source.getServer().getPlayerList().isOp(player.nameAndId()) : Commands.hasPermission(Commands.LEVEL_GAMEMASTERS).test(source))
+                .executes(c -> migrate(c.getSource()))));
             d.register(literal("aste").then(settings)
                 .then(literal("apple_set").requires(source -> source.getEntity() instanceof ServerPlayer player ? source.getServer().getPlayerList().isOp(player.nameAndId()) : Commands.hasPermission(Commands.LEVEL_GAMEMASTERS).test(source))
                 .then(argument("setting",StringArgumentType.word()).then(argument("value",StringArgumentType.greedyString())
@@ -63,6 +70,7 @@ public final class AppleEnchant implements ModInitializer {
     static int number(String k){return Integer.parseInt(config.getProperty(k));}
     static void load(MinecraftServer s){
         progress.clear(); reloading=false;recipesChanged=false;config.clear();
+        config.setProperty("migration","false");ShatteredAppleItem.migrationEnabled=false;
         config.setProperty("ritual","true");config.setProperty("xp","1395");config.setProperty("levels","0");config.setProperty("speed","normal");
         for(int i=0;i<3;i++){
             String k=STATIONS.get(i);config.setProperty(k,"true");
@@ -72,6 +80,7 @@ public final class AppleEnchant implements ModInitializer {
         pack=s.getWorldPath(LevelResource.DATAPACK_DIR).resolve("aste-apple-recipes");
         try{
             if(Files.exists(configFile))try(var r=Files.newBufferedReader(configFile)){config.load(r);}
+            ShatteredAppleItem.migrationEnabled=enabled("migration");
             writeRecipes();save();
         }catch(IOException e){throw new UncheckedIOException(e);}
     }
@@ -130,7 +139,7 @@ public final class AppleEnchant implements ModInitializer {
     }
     static int edit(CommandSourceStack src,String key,String value)throws CommandSyntaxException{
         if(reloading){src.sendFailure(Component.translatable("commands.reload.start"));return 0;}
-        if(!config.containsKey(key))return 0;
+        if(!config.containsKey(key) || key.equals("migration"))return 0;
         if(key.equals("ritual")||STATIONS.contains(key)){if(!List.of("true","false").contains(value))return 0;}
         else if(key.equals("speed")){if(!SPEEDS.contains(value))return 0;}
         else if(key.endsWith("_output")){
@@ -146,6 +155,15 @@ public final class AppleEnchant implements ModInitializer {
         try{if(cooking)writeRecipes();save();}catch(IOException e){config.clear();config.putAll(old);throw new UncheckedIOException(e);}
         if(cooking)reload(src.getServer(),src,old);
         else if(src.getEntity() instanceof ServerPlayer p)render(p,1);
+        return 1;
+    }
+    static int migrate(CommandSourceStack src) {
+        config.setProperty("migration","true");
+        try { save(); } catch(IOException e) { config.setProperty("migration",Boolean.toString(ShatteredAppleItem.migrationEnabled));throw new UncheckedIOException(e); }
+        ShatteredAppleItem.migrationEnabled=true;
+        for(var player:src.getServer().getPlayerList().getPlayers()) ShatteredAppleItem.migrateInventory(player);
+        if(src.getEntity() instanceof ServerPlayer p) { render(p,2);AppleMenu.migrationNotice(p); }
+        else src.sendSuccess(() -> Component.literal("Datapack item migration enabled for this world. Stored items migrate when loaded or accessed."),false);
         return 1;
     }
     static int menu(CommandSourceStack src,int page)throws CommandSyntaxException{render(src.getPlayerOrException(),page);return 1;}
