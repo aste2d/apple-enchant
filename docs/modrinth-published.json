@@ -1,0 +1,584 @@
+[
+  {
+    "version": "1.3.1+mc1.21.4-forge",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "bc289751e867d1dbcdeb010e7996f9f0f236a02ab5362eeed03574623ed359505c1060ffb69989b06fd0860377894712a7f1e00059fd4689fc0dd58c51b8c96f",
+    "modrinth_id": "mwOtEqGZ",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.4-neoforge",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "cfc7dbb6e89e05ba637e359c248d91bcf5a612ccc87e14809d2bfa40bc3f04d5b90d1c70c6386537a692dc4e5171ed7d3e7cf034fe3599e6cd6a2e6464735294",
+    "modrinth_id": "KrQsSdkE",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.5-forge",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "49a2bceb123f605e1cfd631bf9f79d581dbc6ae3147aa801ec2b3acc6ed8eb8f459bf3371dd89a080ca4af9d97af2f2ee4137ff27fb7c67b697a1c81d88e28f3",
+    "modrinth_id": "Gy8weOxH",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.5-neoforge",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "584451215290b7b860d911f2c3f425fbe650e20a7bec9bd0457fd757904fb2fa91eaf56b5aefc8c3f62a2162b1fc116e8fb6304ba06da3f3ea8808354581fa49",
+    "modrinth_id": "vf93pHEo",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.6-forge",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "ad2869ea161c816d1dc4a8f48b0cba0c72672c7a1693ad948a8b3b5dc28cc3c71d7c0d05d9b6b20f1c64cc0d1ae4b37d345c78af1e1b94c857c40986601ae906",
+    "modrinth_id": "amadXJ3l",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.6-neoforge",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "36b364adb87b27f4f28832b09aaf62de3ee293e0a9d0acbcb7a42ba547e697860f75c10d073eab292f49ccdfaab36cefe76b6de91600fb5674faafaae50dfa57",
+    "modrinth_id": "IfhuxHdl",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.7-forge",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "9437acfd1b27dc3be8e7a137f1bcd6971902c25dac3e3a972cfcee7e0e01b5d9f485e2d48bf5131d1338cb2f5c6f701eadccb84277bc19576792311d22c7e828",
+    "modrinth_id": "YFTK10KN",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.7-neoforge",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d76e313c256ae81366e457b65a58005c749ba632f95ced731e1b77b91a6165f90930af7eff2a33d63e8666efdb707d242ee91057caac50ed8f0b5d5c459a9a5e",
+    "modrinth_id": "hlC8KivJ",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.8-forge",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "00dd84278f41fd9e403d20039303fb349af4b63d7bff420add3d0cbcbac2745b52a951e2723218b358d37c60e6d5a403b548b7790d2b9d14cf2a5ed744186b1c",
+    "modrinth_id": "GCkbpg9K",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.8-neoforge",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "c5b98c7c6f4b47e036ae0a8e9df74b62de97a116376e7e410c0b6bd77bb1624fbb12f7bfcc0cfab7f3c9ec08632b452790b20b6baba40318da87cfbaa6153bbc",
+    "modrinth_id": "GwHE8GKp",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.9-forge",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "6f399a0e32aaff2d6e585faa8939dca0f5b4d449d8883a0dff8eefc823eb531b249f4c3367454e8fc229ed800c0b2eea7b380137757a4920dcb75c10953e477d",
+    "modrinth_id": "KYCP3d5P",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.9-neoforge",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "455ebfaad3ca4d869f0005570dcad85a90eafb5fe28cdf8fc3e47006d3bdda2998211581fbe8d0cb19ee54642123c9499b5bc3dbc2fea505e63b91685f31874d",
+    "modrinth_id": "O81RSv4W",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.10-forge",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "f12c9dbe7326389c3ba187671380eb6ab60e4482cdfc5f29036adc4384570396c9f0af5dfb8e56c315048c4227455841d9dd3a4704540668f3fae66ae6717da9",
+    "modrinth_id": "CrT3UQSb",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.10-neoforge",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "105ddde9389f2e797e503c561cd456801cf15713d1db6dba3d0aade7fea2b6a572765a47b492ad04187324992b43ecc1a924c108e469ad23297abc94b0926164",
+    "modrinth_id": "ApHI0geY",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.11-forge",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "731a7a094b3ec7fac13157977c3704b8212ecd4350a4ce961a0337b1854b06c760b01716ffa0221d8b17303604f000b08056798b76cb1f714abfc58e9603a1cc",
+    "modrinth_id": "IAbNapfc",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc1.21.11-neoforge",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "62f2ef3b3d4d06133e7ea30bb20522b541d2b87a43141611ee6cd6cb1721c719c797e1ff9d7eaef41398b2e840ae278b77343c923e415d3271ee1b2029ddaf98",
+    "modrinth_id": "bxkzysB6",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1-forge",
+    "games": [
+      "26.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "f337e42c6c54643e12bcebafee8a6a70c777de8ee9161fadac51237d3489d0b2545066a046835c38ea27f3832b806a7f28fea1d34e9f5eed129ce9b9862e6ba4",
+    "modrinth_id": "e15PGm5r",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1-neoforge",
+    "games": [
+      "26.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d00ba251f2236f5c6519eb7a587321fa868109b0426949ea12cd2c346d0ea49b42dae705c9422b589f89b09ce24c258532b765e0cfe68568711dd44ee3e9e913",
+    "modrinth_id": "EejF3UvL",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1.1-forge",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "e37087e9c3c1a8a3eee6b2ad459cb3f969ac827f29619c7f1bc913b80cf15e81f77fc43065b42a8a205dc86814d4d4c0bfa731e550a5f2fc375d6e69f260dacb",
+    "modrinth_id": "bHcw6f5b",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1.1-neoforge",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "4e3fc5f3188f69bbfdafeaacf66ec3e4c6e79982bbda456c6bedc92c1cd89d50ab1efb10cd432b96a1032e49540ed51ee042f1e3fd2ce5a5f4f4915e6ca4dfee",
+    "modrinth_id": "prNebxAO",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1.2-forge",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "62700c2dc0b9631397ec211733a6ecbafb5e197aecbbeba9e8965dd77777798d4e427e181a2b09d4684717fb0ffd4665fa8ff2b797df12257447b9694e411bbc",
+    "modrinth_id": "8cSeJUa9",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.1.2-neoforge",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "29b1a0c8a15bae8ec4b839f280b7f31fa6c89682c34ffb8f6c0ecfae10224151cd3e73821b327400cb71a1e1a8fc7869696052c648e9609259f8216cf2989763",
+    "modrinth_id": "GFODPNv5",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.2-forge",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "90b01c1b6973a425d713226db1e9a8be92bce91cbef2200397fd72a26a8fe677b0415e15bee480ac808326cf4eb4aba93325c3745643ed759e026690eae8a4b5",
+    "modrinth_id": "RlcvQvO8",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.2-neoforge",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "825ec3e71932ebf62b225771c60bb1fab7dceec98a2dc0651c82a812c5890807ece8b7cdc5268fa47a6819fe43a5af6aeb5b05eece57c86b37bd3a7397081eef",
+    "modrinth_id": "jY5Y8iIB",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.3-forge",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "d5584083b646c3c59304613ca52c4fa22dab3fdc213ce43d77e7de83a61e21bd299c49bdea3c17a820e5bba140f49a8d0571092d28ae8d0bc9ea298d9b3b1b2e",
+    "modrinth_id": "QjQv3m1H",
+    "verified": true
+  },
+  {
+    "version": "1.3.1+mc26.3-neoforge",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "df9596c30a8b70f81c0226459b1fd7169daff8125ea5f83e4e6f8d407d593e7edb018dd266f0c074d2c01aab9957d39018c96deb18ab6828b44c35fab247ae1a",
+    "modrinth_id": "oexDVfWf",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.5-fabric-quilt",
+    "games": [
+      "1.20.5"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "028cb73bfbfe765d2eaecc085c1dc44c88b51a453c6d1c3560ac5e9befd8f17e38c6cb5866c226b49c31e7723871fa58ee553014c4facb800c00bc78829d1c3a",
+    "modrinth_id": "zg0JjZC8",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.5-neoforge",
+    "games": [
+      "1.20.5"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "94e08385dedb889b1ea314daeb269643f958cd53a9cd8cbcc12de1079103d7f2e8cb4b944a92935d2daea27871481a2ae74b8e5901522a13efc4f5c845cc1fc8",
+    "modrinth_id": "oU7NxrLM",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.5-datapack",
+    "games": [
+      "1.20.5"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "bf3a8c3cc058c617449ef8baf44c5202c86ca6411c4891e1a615f34d1c1fb8359c022b2ab8754b9e95123c10c1c2a20f96f64affd99f0c1ac1b9abe88f624179",
+    "modrinth_id": "MTUPWrtH",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.6-fabric-quilt",
+    "games": [
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "5e866d63cbe503241fd2f00815629c7e7fed322cbaacf4f57df2e265bc5d7d3e47eb0ed50168a2bef577a8e1cbf105458ed5ca368663e3d1ea61936cfa2a89bd",
+    "modrinth_id": "2blDjDDu",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.6-forge",
+    "games": [
+      "1.20.6"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "63e82e610dd99a6ec7bd9f725d2ab4972b322ad7c00d620864b94807a96d1d4e8e9c515c4aaef01fedf30c7062c3415d75352cf9880560e674fdcda2920a62ca",
+    "modrinth_id": "l4QaHCHo",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.6-neoforge",
+    "games": [
+      "1.20.6"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "72ec03079eb11d373a670d7ec6c6229def8bb0f39ff89793a7781ea08ec39b5ac775e70737266b64f261654e2133dd14a23766d5b706b1f698bae031ca0627b0",
+    "modrinth_id": "fNoLggdU",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.20.6-datapack",
+    "games": [
+      "1.20.6"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "bf3a8c3cc058c617449ef8baf44c5202c86ca6411c4891e1a615f34d1c1fb8359c022b2ab8754b9e95123c10c1c2a20f96f64affd99f0c1ac1b9abe88f624179",
+    "modrinth_id": "VPJoyo8m",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21-fabric-quilt",
+    "games": [
+      "1.21"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "2e35e3f1dda5f992f6e605604445120004c7e085f8c75f38e080c42997d6170570113c6e8fb44a1bf14234c4ba330e4a13ca15f1781e91553f4c2bb07231d8d4",
+    "modrinth_id": "FEFirDIt",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21-forge",
+    "games": [
+      "1.21"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "0068f0d6d4c7d6438495b4bc0aed73373229d9e2e89214ebe944b791de9d417d29309c0478665065696012aa0e7aeec2c76b760fb3c8007b1298d70568eabad5",
+    "modrinth_id": "Z7Z6Izu2",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21-neoforge",
+    "games": [
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "5e2bb42de8cf8d98d31709b027cc37a305e7be0efd26718b8920dfcaf6177035b057f99b51a896f5f5d1af4fd1a56b7c5e0de08e8de8e17d9882392c3fdfde9c",
+    "modrinth_id": "Rg0MYCPq",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21-datapack",
+    "games": [
+      "1.21"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "9ad9af7cd962db460e56153e1672089bd6aa7da9fd33212a24b1d77ca97dcb9c846b6744540ebb7ffe05669a6ad6b7541d7bd7844b6862f655e09546e24efa04",
+    "modrinth_id": "UQVCL1XZ",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.1-fabric-quilt",
+    "games": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "a82160abd964bb4c79652e5846ae1fd04eb4dbbed1eb6fb931dc5947ecce9dfbcc7c26f9d17adc8d61b31ae9712288fbdcd15ee9ee7f0fb439d665633d896313",
+    "modrinth_id": "Jis1w01o",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.1-forge",
+    "games": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "ba23fe36ccb4c9ed1ef91859cac9716df926d70834f2b02c8570a81510be5c73199bd6b2863e7350ebe02dc29ba7fd6f8b5f6b772578b749ba87271240d16717",
+    "modrinth_id": "kuQDSA4g",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.1-neoforge",
+    "games": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d7909867407ff5e34f7da051fca7afdb55d63d46fc5e5eed9fd3569840b8acc2cf2c746cc6befe9f00a559c7e82b0677213b3bc2b2831416362b51ab324662a6",
+    "modrinth_id": "HVPsMDDt",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.1-datapack",
+    "games": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "9ad9af7cd962db460e56153e1672089bd6aa7da9fd33212a24b1d77ca97dcb9c846b6744540ebb7ffe05669a6ad6b7541d7bd7844b6862f655e09546e24efa04",
+    "modrinth_id": "v8HPjibD",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.2-fabric-quilt",
+    "games": [
+      "1.21.2"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "2fc10ca16c96b86427df84c5cdb0483c81febf39559fbc1815ee736137c7c0b44443eeff20355d0a7a66b5bdc154c94d42bbfd0b1acaa96a5c184833a8fdc0f6",
+    "modrinth_id": "jnComGXe",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.2-neoforge",
+    "games": [
+      "1.21.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d708db6078a6f66d29ab065d0b11b35371c48343019be97d6eaba063ffc9dbd21f7681538cec82dd9f0926e24a1f80da603d09bcac41595ab2ddb6716c11d4b9",
+    "modrinth_id": "4x5dD5q0",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.2-datapack",
+    "games": [
+      "1.21.2"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "21472c67f524a69969b24aa0a0e0ed7b769f6f1c6c5a1c9de8824feb503505919ac6caac705a8a08c5ece4e21d17fe3e76db5d1c8346e84dddb671d21748ac4f",
+    "modrinth_id": "dCteJayq",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.3-fabric-quilt",
+    "games": [
+      "1.21.3"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "14325807ddf483bb8e0d707bde19be721811d2a966550576e018b79f072f41c3468f197670972440aa3740a488651c268fdd46a393121ed2ee9358eb2e9bd39b",
+    "modrinth_id": "EDNxKXUh",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.3-forge",
+    "games": [
+      "1.21.3"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "sha512": "410f287a96a50a9bcdc9ef6ef8bd8474fbc587321ef79a58e98ac690abeede71299452d9b028045965b94aea23bde4de58e9af31c5bedba96fad23eaed7fc821",
+    "modrinth_id": "8c9QLmOl",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.3-neoforge",
+    "games": [
+      "1.21.3"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d458133bb0f6c001ada46b98be309041e778005014992b242fe2faa4331f350dfd740de47ad9bd7d9abe75b6ea7119be2fae79c8f11eb6d40eca387f76c810a1",
+    "modrinth_id": "nn0VgxCq",
+    "verified": true
+  },
+  {
+    "version": "1.3.2+mc1.21.3-datapack",
+    "games": [
+      "1.21.3"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "21472c67f524a69969b24aa0a0e0ed7b769f6f1c6c5a1c9de8824feb503505919ac6caac705a8a08c5ece4e21d17fe3e76db5d1c8346e84dddb671d21748ac4f",
+    "modrinth_id": "PkL9JG5G",
+    "verified": true
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "game": "1.20.1",
+    "mode": "fabric",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true,
+    "java": 17,
+    "extended_gameplay": true,
+    "menu_languages": [
+      "en_us",
+      "zh_cn",
+      "zh_tw",
+      "ja_jp"
+    ]
+  },
+  {
+    "game": "1.20.1",
+    "mode": "quilt",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true,
+    "java": 17,
+    "extended_gameplay": true,
+    "menu_languages": [
+      "en_us",
+      "zh_cn",
+      "zh_tw",
+      "ja_jp"
+    ]
+  },
+  {
+    "game": "1.20.1",
+    "mode": "forge",
+    "startup": true,
+    "errors": [],
+    "cooking_outputs": {
+      "gold_nugget": true,
+      "apple": true,
+      "poisonous_potato": true
+    },
+    "gameplay": true,
+    "java": 17,
+    "extended_gameplay": true,
+    "menu_languages": [
+      "en_us",
+      "zh_cn",
+      "zh_tw",
+      "ja_jp"
+    ]
+  }
+]

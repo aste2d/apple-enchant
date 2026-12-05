@@ -5,7 +5,7 @@ const version=game==='1.21.2'?'1.21.3':game==='1.20.5'?'1.20.6':game==='1.21.7'?
 // Correct legacy minecraft-data schemas against vanilla's STREAM_CODEC definitions.
 const req=require('node:module').createRequire(require.resolve(process.env.APPLE_MINEFLAYER || '/tmp/kqc-tools/bot/node_modules/mineflayer'));
 const protocolData=req('minecraft-data')(version);
-const fields=protocolData.protocol.types.SlotComponent[1][1].type[1].fields;
+const fields=protocolData.protocol.types.SlotComponent?.[1][1].type[1].fields;
 if (['1.21.2','1.21.3'].includes(game)) fields.custom_model_data='varint';
 if (['1.20.5','1.20.6','1.21','1.21.1'].includes(game)) {
  const food=fields.food[1];
@@ -23,7 +23,7 @@ let packResult;
 bot._client.on('packet',(data,meta)=>{if(meta.name==='resource_pack_send'||meta.name==='add_resource_pack'){
  if(process.env.APPLE_NATIVE_EXTENDED==='1') packResult=(async()=>{
   try{
-   const res=await fetch(data.url);const bytes=Buffer.from(await res.arrayBuffer());
+   const res=await fetch(data.url,{signal:AbortSignal.timeout(10000)});const bytes=Buffer.from(await res.arrayBuffer());
    const hash=require('node:crypto').createHash('sha1').update(bytes).digest('hex');
    if(!res.ok||hash!==data.hash)throw new Error('pack hash / HTTP status');
    console.log('APPLE_ASSERT_resource_pack_http_sha1',hash);return true;
@@ -81,6 +81,7 @@ bot.once('spawn',async()=>{
   if(blast.outputItem()?.name!==carrier)throw new Error('special apple carrier');
   await blast.takeOutput();blast.close();await wait(300);
   const apple=bot.inventory.items().find(i=>i.name===carrier);
+  if(game==='1.20.1' && !apple.nbt?.value?.Enchantments?.value?.value?.length)throw new Error('missing enchantment glint');
   await bot.equip(apple,'hand');bot.activateItem();await wait(2100);bot.deactivateItem();await wait(300);
   const poison=bot.registry.effectsByName.Poison||bot.registry.effectsByName.poison;
   if(poison && bot.entity.effects[poison.id])throw new Error('carrier poison survived');

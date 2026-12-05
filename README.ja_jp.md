@@ -74,14 +74,15 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 <details>
 <summary>導入・設定・技術情報</summary>
 
-以下は 1.3.x の技術情報です。**1.3.2** では Minecraft **1.20.5–1.21.3** 向けに完全版 MOD と固定ルールのデータパックを追加しました。上記は現在の初期設定での遊び方です。MOD 版ではサーバー管理者が設定を変更できます。
+以下は 1.3.x の技術情報です。**1.3.3** では **Minecraft 1.20.1** 向けの完全版 Fabric / Quilt・Forge MOD を追加しました。**1.3.2** は **1.20.5–1.21.3** の完全版 MOD と固定ルールのデータパックに対応します。上記は現在の初期設定での遊び方です。MOD 版ではサーバー管理者が設定を変更できます。
 
 ### 対応する Minecraft バージョン
 
 | エディション | 対応する正式リリース |
 | --- | --- |
-| 完全版 Fabric / Quilt / NeoForge MOD | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
-| 完全版 Forge MOD | 上記と同じ。ただし 1.20.5 と 1.21.2 は公式 Forge がないため対象外 |
+| 完全版 Fabric / Quilt MOD | 1.20.1, 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| 完全版 NeoForge MOD | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| 完全版 Forge MOD | Fabric / Quilt と同じ。ただし 1.20.5 と 1.21.2 は公式 Forge がないため対象外 |
 | 単独データパック | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 
 使用する Minecraft バージョンが表示されたファイルを選んでください。**1.20.5–1.21.1 のデータパック版のみ**、特別なリンゴはエンチャントされたきらめくスイカの薄切りの見た目を保ち、醸造にも使えます。完全版 MOD では、これらの旧バージョンでも醸造への使用を防ぎます。[互換性テストの記録](https://github.com/aste2d/apple-enchant/blob/main/docs/COMPATIBILITY.md)。
@@ -90,12 +91,12 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 
 | | MOD 版 | データパック版 |
 | --- | --- | --- |
-| 導入先 | Fabric、Quilt、Forge、NeoForge の専用サーバー。Fabric / Quilt は Fabric API も必要です。1.20.5–1.21.x は Java 21、26.x は Java 25 | 対応するリリースをワールドの `datapacks` フォルダーに配置 |
+| 導入先 | Fabric、Quilt、Forge、NeoForge の専用サーバー。Fabric / Quilt は Fabric API も必要です。1.20.1 は Java 17、1.20.5–1.21.x は Java 21、26.x は Java 25 | 対応するリリースをワールドの `datapacks` フォルダーに配置 |
 | 設定 | OP 向けのゲーム内設定 | 固定のルール。設定メニューなし |
 | アイテムの見た目 | 任意のサーバーリソースパックで専用の 16×16 テクスチャを表示 | エンチャントの輝きが付いたバニラのきらめくスイカの薄切り |
 | クライアント側の導入 | MOD は不要 | MOD・リソースパックともに不要 |
 
-1.20.5–1.21.3 向けの更新は [GitHub](https://github.com/aste2d/apple-enchant/releases/tag/v1.3.2-legacy) からダウンロードできます。Modrinth への同期は別途行います。他のバージョンは [Modrinth](https://modrinth.com/datapack/apple-enchant/versions) から入手できます。同じワールドでは、いずれか一方のエディションを使用します。MOD の JAR をサーバーの `mods` フォルダーに入れて再起動してください。Forge / NeoForge の 1.3.1 と 1.3.2 は設定・専用テクスチャ・アイテム移行に対応したネイティブ MOD です。旧 1.3.0 は固定ルールのデータパックを包んだものです。
+[Modrinth](https://modrinth.com/datapack/apple-enchant/versions) または [GitHub Releases](https://github.com/aste2d/apple-enchant/releases) からダウンロードしてください。同じワールドでは、いずれか一方のエディションを使用します。MOD の JAR をサーバーの `mods` フォルダーに入れて再起動してください。Forge / NeoForge の 1.3.1 以降は設定・専用テクスチャ・アイテム移行に対応したネイティブ MOD です。旧 1.3.0 は固定ルールのデータパックを包んだものです。Minecraft 1.20.1 は完全版 MOD のみで、データパック版は提供していません。
 
 MOD にはリソースパック機能を同梱しています。パックを受け入れると専用のリンゴが表示され、拒否するとエンチャントの輝きが付いたきらめくスイカの薄切りになります。機能は変わりません。
 

@@ -40,6 +40,7 @@ def test(arg):
         if cached.exists(): jar.symlink_to(cached)
         else: download_server(game,jar)
     java=JAVA21 if game.startswith('1.') else JAVA25
+    if game=='1.20.1':java=Path(os.environ['APPLE_JAVA17_HOME'])/'bin/java' if os.getenv('APPLE_JAVA17_HOME') else next((CACHE/'tools/java17').glob('*/Contents/Home/bin/java'))
     launch=[str(java),'-Xmx850M','-jar',str(jar),'nogui']
     env=dict(os.environ)
     if mode=='datapack':
@@ -74,7 +75,7 @@ def test(arg):
             shutil.copy2(api,mods/api.name)
         elif mode in ('forge','neoforge'):
             
-            compiled=ROOT/'build/releases'/f'apple-enchant-1.3.1+{game}-{mode}.jar'
+            compiled=ROOT/'build/releases'/f'apple-enchant-{"1.3.3" if game=="1.20.1" else "1.3.1"}+{game}-{mode}.jar'
             for previous in mods.glob('apple-enchant-*.jar'):previous.unlink()
             shutil.copy2(compiled,mods/compiled.name)
             base=CACHE/(mode+'-'+game)
@@ -122,7 +123,7 @@ def test(arg):
     errors=[x for x in content.splitlines() if '/ERROR' in x or 'Failed to load' in x or 'Couldn\'t load' in x]
     result={'game':game,'mode':mode,'startup':'Done (' in content,'errors':errors,
             'cooking_outputs':{name:('id: "minecraft:'+name+'"') in content for name in ['gold_nugget','apple','poisonous_potato']},'log':str(log)}
-    if TARGETS[game]<57:result['cooking_outputs']['poisonous_potato'] |= 'id: \"minecraft:glistering_melon_slice\"' in content
+    if game=='1.20.1' or TARGETS[game]<57:result['cooking_outputs']['poisonous_potato'] |= 'id: \"minecraft:glistering_melon_slice\"' in content
     result['cooking_outputs']['poisonous_potato'] |= 'id: "aste:shattered_golden_apple"' in content
     if os.getenv('APPLE_GAMEPLAY')=='1' and (world/'gameplay.log').exists():result['gameplay']='APPLE_GAMEPLAY_PASS' in (world/'gameplay.log').read_text(errors='replace')
     (world/'result.json').write_text(json.dumps(result,indent=2))

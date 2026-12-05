@@ -4,8 +4,9 @@ Validated on 2026-12-06. Only tagged releases are supported; snapshots are not i
 
 | Edition | Minecraft releases | Validation |
 | --- | --- | --- |
-| Full Fabric / Quilt / NeoForge mod | 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release build, dedicated-server startup, three cooking outputs and reload |
+| Full Fabric / Quilt mod | 1.20.1, 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release build, dedicated-server startup, three cooking outputs and reload |
 | Full Forge mod | Same releases except 1.20.5 and 1.21.2 | Those two Minecraft versions have no official Forge release |
+| Full NeoForge mod | 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release build, dedicated-server startup, three cooking outputs and reload |
 | Standalone datapack | 1.20.5–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Per-release vanilla server load, three cooking outputs and reload |
 
 **1.3.2** supplies the previously missing 1.20.5–1.21.3 full mods and updates their datapacks. For 1.21.4 and later, the full Fabric / Quilt mod and datapack remain 1.3.0; native Forge / NeoForge remains 1.3.1. These editions have the same 1.3.x gameplay features. Older Forge / NeoForge 1.3.0 packages were fixed-rule datapack wrappers, not full mods.
@@ -22,7 +23,8 @@ These are representative gameplay checks, not a claim that every client interact
 
 ## Limits
 
-- Minecraft versions before 1.20.5 are not covered by this release.
+- Minecraft 1.20.1 is supported by full Fabric / Quilt and Forge mods in 1.3.3. Minecraft 1.20.2–1.20.4 and versions before 1.20.1 are not covered.
+- No 1.20.1 datapack is supplied: the NBT-era datapack cannot retain the edible glistering-melon behavior. The author chose full mods only for 1.20.1.
 - Forge has no official 1.20.5 or 1.21.2 build. NeoForge, Fabric, Quilt and datapack alternatives are available for both.
 - Dedicated servers are the tested mod environment. Client installation is unnecessary.
 - Existing world upgrades and historical-item migration require a backup; this matrix does not test every combination of other mods.
@@ -63,3 +65,15 @@ The generated Fabric packs were inspected for each release: pack formats 32, 34 
 No claim is made that every mod combination or visual client has been tested. See [legacy results](legacy-compatibility-results.json) and [1.3.2 files and hashes](release-manifest-1.3.2.json).
 
 Build the individual ports with the existing scripts, run `ports/native_acceptance.py` against isolated loader caches, then run `python3 ports/backport_release.py /path/to/legacy-tests`. Promotion refuses failed checks and changed mod artifacts; it updates release metadata and the current license text, preserving the tested compiled classes and gameplay resources.
+
+## 1.3.3: Minecraft 1.20.1
+
+Two full-mod artifacts cover Fabric / Quilt and Forge. All three loaders passed dedicated-server tests on Java 17 with a vanilla-protocol client that did not install Apple Enchant.
+
+Checks cover enchanting, exact XP spending and recovery, action-earned advancements, special-apple consumption and enchantment glint, both settings pages, all four menu languages, custom cooking outputs/times/XP, invalid inputs, non-OP permissions, vanilla statistics, and migration in inventories and chests with counts and unrelated NBT preserved. Forge's extra item registry reference is updated during migration.
+
+The optional resource pack downloads over the existing Minecraft TCP port; its SHA-1 and approved texture/model are checked. The Fabric / Quilt port hosts Polymer's combined resource pack instead of the old AutoHost default localhost address. A custom public URL can be configured for proxies. Clients declining the pack keep the enchanted glistering-melon appearance.
+
+The Forge artifact is compiled against official mappings, reobfuscated for the 1.20.1 runtime and includes a Mixin refmap. It is not a datapack wrapper. These are automated protocol/asset tests, not a claim that a visual client or every other mod combination was tested on 1.20.1.
+
+See [1.20.1 results](compatibility-1.20.1.json), [1.3.3 manifest](release-manifest-1.3.3.json), and [build instructions](../ports/v1201/README.md).

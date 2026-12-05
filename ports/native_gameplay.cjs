@@ -1,5 +1,6 @@
 // Exercises native-only compatibility beyond the common ritual / cooking checks.
 module.exports=async({bot,cmd,check,wait,chats})=>{
+  const legacy=bot.registry.version['<']('1.20.5');
   const fs=require('node:fs');
   const path=require('node:path');
   const config=()=>Object.fromEntries(fs.readFileSync('world/aste-apple.properties','utf8').split('\n').filter(x=>x&&!x.startsWith('#')).map(x=>x.replace(/\\([:=])/g,'$1').split('=')));
@@ -9,6 +10,12 @@ module.exports=async({bot,cmd,check,wait,chats})=>{
   bot._client.write('client_command',{actionId:'request_stats'});
   for(let i=0;i<30&&!stats;i++)await wait(100);
   assert(stats,'vanilla_statistics_after_eating');
+  if(legacy) {
+    for(const [locale,expected] of [['zh_cn','金苹果附魔'],['zh_tw','金蘋果附魔'],['ja_jp','金のリンゴのエンチャント'],['en_us','Golden Apple Enchanting']]) {
+      const start=chats.length;bot.setSettings({locale});await wait(250);await cmd('aste settings');
+      assert(chats.slice(start).some(s=>s.includes(expected)),'menu_language_'+locale);
+    }
+  }
   await cmd('aste settings');assert(chats.some(s=>s.includes('XP cost')),'settings_page_one');
   await cmd('aste settings project aste:loaded/apple_enchant 2');
   assert(chats.some(s=>s.includes('Migrate datapack item')),'settings_page_two');
@@ -29,27 +36,27 @@ module.exports=async({bot,cmd,check,wait,chats})=>{
       assert(config()[station+suffix]===value,'setting_'+station+suffix+'_'+value);
     }
     const recipe=JSON.parse(fs.readFileSync(path.join('world/datapacks/aste-apple-recipes/data/aste/'+(bot.registry.version['<']('1.21')?'recipes':'recipe'),`apple_${station}.json`)));
-    assert(recipe.result.id==='minecraft:diamond'&&recipe.experience===17,'custom_recipe_'+station);
+    assert((legacy?recipe.result:recipe.result.id)==='minecraft:diamond'&&recipe.experience===17,'custom_recipe_'+station);
     for(const [suffix,value] of [['_output',station==='furnace'?'gold_nugget':station==='smoker'?'apple':'shattered'],['_time',station==='blast_furnace'?'200':'600'],['_xp',station==='blast_furnace'?'395':'1395']]){
       await cookingSetting(station+suffix,value);
     }
   }
   await cmd('clear @s');
-  await cmd('give @s glistering_melon_slice[minecraft:custom_data={aste_shattered_apple:1b,qa_keep:42}] 3');
+  await cmd(legacy?'give @s glistering_melon_slice{aste_shattered_apple:1b,qa_keep:42} 3':'give @s glistering_melon_slice[minecraft:custom_data={aste_shattered_apple:1b,qa_keep:42}] 3');
   await cmd('setblock 3 100 0 chest');
-  await cmd('item replace block 3 100 0 container.0 with glistering_melon_slice[minecraft:custom_data={aste_shattered_apple:1b,qa_keep:42}] 5');
+  await cmd(legacy?'item replace block 3 100 0 container.0 with glistering_melon_slice{aste_shattered_apple:1b,qa_keep:42} 5':'item replace block 3 100 0 container.0 with glistering_melon_slice[minecraft:custom_data={aste_shattered_apple:1b,qa_keep:42}] 5');
   await cmd('aste apple_migrate');
   assert(config().migration==='true','migration_persisted');
-  await check('execute if items entity @s hotbar.* aste:shattered_golden_apple[minecraft:custom_data~{qa_keep:42}]','inventory_migrated');
-  await check('execute if items block 3 100 0 container.0 aste:shattered_golden_apple[minecraft:custom_data~{qa_keep:42}]','container_migrated');
-  await check('execute if data block 3 100 0 Items[{id:"aste:shattered_golden_apple",count:5}]','migration_count');
+  await check(legacy?'execute if data entity @s Inventory[{id:"aste:shattered_golden_apple",tag:{qa_keep:42}}]':'execute if items entity @s hotbar.* aste:shattered_golden_apple[minecraft:custom_data~{qa_keep:42}]','inventory_migrated');
+  await check(legacy?'execute if data block 3 100 0 Items[{id:"aste:shattered_golden_apple",tag:{qa_keep:42}}]':'execute if items block 3 100 0 container.0 aste:shattered_golden_apple[minecraft:custom_data~{qa_keep:42}]','container_migrated');
+  await check(legacy?'execute if data block 3 100 0 Items[{id:"aste:shattered_golden_apple",Count:5b}]':'execute if data block 3 100 0 Items[{id:"aste:shattered_golden_apple",count:5}]','migration_count');
   await cmd('give @s glistering_melon_slice');
-  await check('execute if items entity @s hotbar.* minecraft:glistering_melon_slice','ordinary_melon_unchanged');
+  await check(legacy?'execute if data entity @s Inventory[{id:"minecraft:glistering_melon_slice"}]':'execute if items entity @s hotbar.* minecraft:glistering_melon_slice','ordinary_melon_unchanged');
   await cmd('give @s aste:shattered_golden_apple'); // Chat hover must remain vanilla-compatible.
   const item=bot.inventory.items().find(i=>i.name===(bot.registry.version['<']('1.21.2')?'glistering_melon_slice':'poisonous_potato'));
   assert(item,'migrated_wire_identity');
   await bot.equip(item,'hand');await wait(300);
-  await check('execute if items entity @s weapon.mainhand aste:shattered_golden_apple','inventory_click_preserves_native_identity');
+  await check(legacy?'execute if data entity @s SelectedItem{id:"aste:shattered_golden_apple"}':'execute if items entity @s weapon.mainhand aste:shattered_golden_apple','inventory_click_preserves_native_identity');
   // All settings are server-operator-only, even though read-only page entry is public.
   const mineflayer=require(process.env.APPLE_MINEFLAYER || '/tmp/kqc-tools/bot/node_modules/mineflayer');
   const visitor=mineflayer.createBot({username:'AppleVisitor',host:'127.0.0.1',port:bot._client.socket.remotePort,version:bot.version,auth:'offline'});

@@ -9,6 +9,7 @@ import sys
 from datapack import ROOT, TARGETS, transform
 
 DEPS={
+ '1.20.1':('0.92.13+1.20.1','0.5.19+1.20.1'),
  '1.20.5':('0.97.8+1.20.5','0.8.0-beta.7+1.20.5'),
  '1.20.6':('0.100.8+1.20.6','0.8.5+1.20.6'),
  '1.21':('0.102.0+1.21','0.9.9+1.21'),
@@ -30,7 +31,7 @@ DEPS={
  '26.3':('0.166.2+26.3','0.18.7+26.3')}
 
 def build(game):
-    api,poly=DEPS[game]; old=game.startswith('1.'); fmt=TARGETS[game]
+    api,poly=DEPS[game]; old=game.startswith('1.'); fmt=15 if game=='1.20.1' else TARGETS[game]
     target=ROOT/'build/fabric'/game;target.mkdir(parents=True,exist_ok=True)
     if (target/'src').exists():shutil.rmtree(target/'src')
     shutil.copytree(ROOT/'fabric/src',target/'src')
@@ -106,6 +107,9 @@ abstract class AppleBrewingMixin {
             data['display']['background']='minecraft:textures/block/moss_block.png'
         p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     legacy.resources(res,fmt)
+    if game=='1.20.1':
+        from v1201 import adapt
+        adapt(target)
     patches=ROOT/'ports/patches'/game
     if patches.exists():
         for patch in sorted(patches.glob('*.patch')):subprocess.run(['git','apply','--no-index',str(patch)],cwd=target,check=True)

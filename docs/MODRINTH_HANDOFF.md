@@ -1,6 +1,6 @@
-# Modrinth synchronization handoff
+# Modrinth publishing record
 
-The user requested that another agent synchronize Modrinth. This chat updates GitHub only.
+The author authorized direct Modrinth synchronization. The 26 native 1.3.1 files and 22 legacy-version 1.3.2 files have been published and their hashes and tags read back. See [published version IDs](modrinth-published.json).
 
 ## Description and screenshots
 
@@ -35,4 +35,8 @@ Publish the 22 files from GitHub release `v1.3.2-legacy` using `docs/release-man
 
 Prefer these files when filtering downloads for the corresponding older Minecraft versions; keep historical downloads unchanged. Do not relabel old 1.0.x wrappers. Other 1.21.4+ releases remain unchanged. Match SHA-512 checksums after upload and check that the version-filtered download page offers 1.3.2.
 
-The four READMEs currently link directly to the GitHub backport release while Modrinth sync is pending. Once all files are published and verified, remove that temporary synchronization wording; keep the specific edition limitation above.
+The four READMEs now link to Modrinth and GitHub. The older-datapack brewing limitation remains documented.
+
+## 1.3.3: Minecraft 1.20.1
+
+Two files cover full Fabric / Quilt and full Forge. Use `docs/release-manifest-1.3.3.json` for exact files and hashes. The author explicitly chose not to publish a 1.20.1 datapack. Do not add datapack or NeoForge tags to these files. Java 17 is required; Fabric / Quilt additionally requires the matching Fabric API.
