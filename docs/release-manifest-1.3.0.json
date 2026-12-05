@@ -1,0 +1,505 @@
+[
+  {
+    "version": "1.3.0+mc26.3-fabric-quilt",
+    "id": "O8zSqRmg",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "1d3439f1d3f1487a2da8622ba4a203927cdf4ee128cccd828feb956ecac306055fb9b8f1f315dd09567385bba1834d52729294fc49e59aa6521c46af883b8ca3",
+    "file": "apple-enchant-1.3.0+26.3-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.2-fabric-quilt",
+    "id": "aUPLry55",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "7463dc0b10bf762dd1c4663373209ff441a1663cd3a04d61eb230ad1f1cd6330239c27a23dc6bbba2254d6f3f2990d70b5f7194ad7b5ecb83535fd543660482d",
+    "file": "apple-enchant-1.3.0+26.2-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1.2-fabric-quilt",
+    "id": "7dKPjZ6v",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "0374983b219e2f47bc709df03c94061c6171eea458691bb52347106f0da8fb6ce0f75c31c3426bb57887db5c4e36057c47e42e25a1a5738fe55943537b8fa82d",
+    "file": "apple-enchant-1.3.0+26.1.2-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1.1-fabric-quilt",
+    "id": "JVBhgGtl",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "9730e7cda6e24ff0d294375b8fc35360a1fa7a8603909fe9ac186b09f786a1cc89cf2b3965cf96bbc9f2a97555f43a3cb433c2437e9b4e395178e113a4a9298b",
+    "file": "apple-enchant-1.3.0+26.1.1-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1-fabric-quilt",
+    "id": "XZ85tVIm",
+    "games": [
+      "26.1.2",
+      "26.1.1",
+      "26.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "e854e2bec164dd1adef6eb26a0b14b7d4464f212e56fa2632c4d78219328b585a7b3541194044a5a14629e2d71c38c9aa51912d9db97fd9ba54e5e4f440029da",
+    "file": "apple-enchant-1.3.0+26.1-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.11-fabric-quilt",
+    "id": "YBetctkY",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "30af8c83c413a55243dc6f8abc623cfac01961be497cc647e0a55ece43ade6eed9791a2c1d34ef393ce51c601f22b1f586b92da9d9b586b1c455757fc8b2b176",
+    "file": "apple-enchant-1.3.0+1.21.11-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.10-fabric-quilt",
+    "id": "VPM00w9I",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "b98c803a83e9ee2fac078a26a4c9a88c7e78f4c8459b138cdfebe72ba2802b8c6cc39619067765a172d2249ca797c2b9b7ab9dc8306b87e126d29b168b81210c",
+    "file": "apple-enchant-1.3.0+1.21.10-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.9-fabric-quilt",
+    "id": "EQbPo9xP",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "662170bdf80638fc2235568111b63bf9aa250dbee6715249cc77c2caf541264a7d6aa7e5e2bc4b8493d0f90e65c5ee8768cbceb9c6900bcdf6edfbb50dbb2f02",
+    "file": "apple-enchant-1.3.0+1.21.9-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.8-fabric-quilt",
+    "id": "CJwAWh0m",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "31aae976aa8bd445c20150e9531bf12fc650d57dba293e187a29ab1fad2f548f3779348c5300fb4530e658e62cbb1c0c800a7c06352931ec79f8e3363f811a46",
+    "file": "apple-enchant-1.3.0+1.21.8-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.7-fabric-quilt",
+    "id": "iwxurk94",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "8d00e6a5bc92653927bb237438737f82ecd8946128510e65197d466f6ddaf78a8f37c1a6a1b8059533b2c02032f377246a98e1dcd69b0eecd9a6141860880070",
+    "file": "apple-enchant-1.3.0+1.21.7-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.6-fabric-quilt",
+    "id": "jtKI6SzZ",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "a6137def8eb6eb0e135b08912a44aec9cc867e7c1dea4236eb440d78f1a6baead8b02d3cc976c7c5743b29adf4bcf727a099e73b43ec309ff7247a347a667d6f",
+    "file": "apple-enchant-1.3.0+1.21.6-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.5-fabric-quilt",
+    "id": "yIGaJDRG",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "83a95b0ea2ccf0cf5b065adbc7818d342c896399fc12e6a0018b99d539ebfea26e433c5c5ca0ed42a3063152a31de132081b6eb6309843ecb2f6d5f941e55f6c",
+    "file": "apple-enchant-1.3.0+1.21.5-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.4-fabric-quilt",
+    "id": "aWQG809P",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "2b338bcc1154f9dc74a0a5e7ac147251afbf15e02a5029a4d1f7f9c476b62a99c4f415a9e912413266c6192a43a1d7d18275bdee25be757edfcbd7ed7da2878a",
+    "file": "apple-enchant-1.3.0+1.21.4-fabric-quilt.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.3-forge-neoforge",
+    "id": "u6Nj65V7",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "eaa081d9d22cf35d3345b46271c0982b0eb509f6413a84c963dbb00d11dfad8105ab0a7bebeebda667cc668931c800bdfa8d6f84397cd64d59b25d64f50a5d00",
+    "file": "apple-enchant-1.3.0+26.3-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.2-forge-neoforge",
+    "id": "lloNDafC",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "ac05b9be3ce2951a74a5b439b1e6e419faf0c47dddcce3cdd1a3265c5561b5276ae276e26b08a7c928a1949b79c5cc61229a5d9c4de996da5870fb0da886094e",
+    "file": "apple-enchant-1.3.0+26.2-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1.2-forge-neoforge",
+    "id": "PffDIGD7",
+    "games": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "173d5ed4dabdd47f06b719add6e9d89885c5ba03cfccef9633c5a8276ce4ca926fd7e46d32b4b731590b35f1ee542d87dd83bebd015868a2f40f7bf17b45818e",
+    "file": "apple-enchant-1.3.0+26.1.2-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1.1-forge-neoforge",
+    "id": "Zj9jPFLq",
+    "games": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "a8c33eb078fe4163092aaac5321579ef31751ae3badb36ddbb507cea123e43ef53c07e5d2b84b5816f654123c011b6198704d5509ccabd8672fcb7bbd6a5d1ac",
+    "file": "apple-enchant-1.3.0+26.1.1-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1-forge-neoforge",
+    "id": "3QMwulPQ",
+    "games": [
+      "26.1.2",
+      "26.1.1",
+      "26.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "674646b94ad599da66fc847fcb323cf199b5eef095d367dc0d47f8b6aecfbf376755d0982cd027cbd2cc04ad92e86d8c3ec7a58bbbf04cfc8be92a2d6f3809cb",
+    "file": "apple-enchant-1.3.0+26.1-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.11-forge-neoforge",
+    "id": "VkWUoffq",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "642c61f70e251de48b1d6cb421c37eafd260b1f9cc690b3d151ff6826e07bfe83fe1b00544f9fb0c20d3f24ff1cafcb25ee143986a1c1666c3edae8e8a092036",
+    "file": "apple-enchant-1.3.0+1.21.11-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.10-forge-neoforge",
+    "id": "GLYmhh5e",
+    "games": [
+      "1.21.10"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "81c92fe46ec35198233facb420e698034b21b04ad9bdc77c4a3a80eb3460d0c6c2b691470e877579d7e5f9558ce646db1eca8ba9917412ddc5f2d60c16fb0aa9",
+    "file": "apple-enchant-1.3.0+1.21.10-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.9-forge-neoforge",
+    "id": "Y6asaWhy",
+    "games": [
+      "1.21.9"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "b944d39ef4c740da0ef11949c6fc55b8de15b725ecde9d2998927ba2bf0377e459419b7252868d0fca0dcae142f7b2588b064c8bde204d6403d0e4d0f973298c",
+    "file": "apple-enchant-1.3.0+1.21.9-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.8-forge-neoforge",
+    "id": "PS5XJOlC",
+    "games": [
+      "1.21.8"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "04945761f8d61ee109f284c77e41af3566dbcb95eb7fc3b389af00a19f2b55eccbfdc644a1d292472aeb84752d17d136344603f515bb65ff0e68d242c8ac2b17",
+    "file": "apple-enchant-1.3.0+1.21.8-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.7-forge-neoforge",
+    "id": "azBsOI2b",
+    "games": [
+      "1.21.7"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "6cb295ae237e2d8e1024574484c2352cb02c639a4e61dc79262385fb5998a6997734d7aa4c38f8e8ea28a34b253150e4e268434bf577cc160a87306eb853eed2",
+    "file": "apple-enchant-1.3.0+1.21.7-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.6-forge-neoforge",
+    "id": "Qy4EgBhi",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "4313b9b09809511f24e95a0aae560ea652e9f256d2c42442f5e4164497d7cac1b14282c84efa692699cb5e1d1dc8f9df435d794de3dcb6e82bcd8efab17254a2",
+    "file": "apple-enchant-1.3.0+1.21.6-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.5-forge-neoforge",
+    "id": "vjv7H7aZ",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "23cc680427bfcda2d64e92ddfe912f5fc8f7ffdec8408ac298f79a1118c2b6b23c40279db7b9fa20c4e0bf2bc24a9109bc101ca8bae43fce762f31b4d393d2b2",
+    "file": "apple-enchant-1.3.0+1.21.5-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.4-forge-neoforge",
+    "id": "gfZkgj3n",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "sha512": "ec6283ccc34422dc9b034add8b6d27aa66a9af63bd45e786ce0b4c770d736c1a0780786fee958c47dc7a98aecba8412f79e24feaf8cf1da264f4820ef3a67baa",
+    "file": "apple-enchant-1.3.0+1.21.4-datapack-mod.jar",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.3-datapack",
+    "id": "7x0RtsJY",
+    "games": [
+      "26.3"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "ddf2d7bfcb846ad1f1585f24548fd8425501723e95a23cc665c5806428ea4d1c5bfe6fcb6878108e9eb5c06dd59f9ccd8ee7ad94706ad5fda53512c89b1efd84",
+    "file": "apple-enchant-1.3.0+26.3-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.2-datapack",
+    "id": "JuDfVGRH",
+    "games": [
+      "26.2"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "0d276c3df91a23ce845f9c2474363e6856189e7a9aea078da4f4117bf9f93412e2e0e56535b5c96ee3ad5cd602ab17159ce72fa9c69b3e8a68bef873e43f57a8",
+    "file": "apple-enchant-1.3.0+26.2-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc26.1-datapack",
+    "id": "XKjrpSKA",
+    "games": [
+      "26.1.1",
+      "26.1.2",
+      "26.1"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "de2e768c083df34559d3af6f69d6fec7c8712ddbe7814929f347c54f1f3048a02d365beb1d22bddf8a648249e0e65e98a477337e1d8e9587ca9a8d3a56d350d0",
+    "file": "apple-enchant-1.3.0+26.1-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.11-datapack",
+    "id": "FlEaNxyU",
+    "games": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "0c654be3ccc6df170b032ed395f9990dec1997fc9880165286162381d60c1a1c62ac7f3440962871e0525b8f3ca73e8c6904cf00174d173e7debe20f9090352b",
+    "file": "apple-enchant-1.3.0+1.21.11-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.9-datapack",
+    "id": "luPGlxcD",
+    "games": [
+      "1.21.9",
+      "1.21.10"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "9dcfe05329b8c8b2f4db4b07366c11dfbcb0a6c9a916bc28f924abdc5a5a3285a0206a67924d45cc7ee5ded3e9519cc1f9b29addd801d21a3160bf6e6b05accd",
+    "file": "apple-enchant-1.3.0+1.21.9-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.7-datapack",
+    "id": "M804QAVs",
+    "games": [
+      "1.21.7",
+      "1.21.8"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "0882c97fe81daf447baf7f2dece1dae079f9bb7409c4f60edb98aa670f76c70cbd0b0c61248f4775a740192d9751b46d7d9483cdb15409ddc0e2dcaf4fd7e5db",
+    "file": "apple-enchant-1.3.0+1.21.7-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.6-datapack",
+    "id": "209826jn",
+    "games": [
+      "1.21.6"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "ee3d20f66737ca28c83f03bfa4b17771eaee20d711dbcfc8bbbf4c0040491f4bfaa94de7e2fba7ca08aeed21f6f172014a00a1676d26924bbdcb984e676035b0",
+    "file": "apple-enchant-1.3.0+1.21.6-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.4-datapack",
+    "id": "68o2NBul",
+    "games": [
+      "1.21.4"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "0329207551079f43a7187967f0b65a8995cc276118a043cdffff7afbab1d1564958a869d17974c35cb83d109a5b32f700723bf52283b42651775af42f3f28c4d",
+    "file": "apple-enchant-1.3.0+1.21.4-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.2-datapack",
+    "id": "JrIAKScZ",
+    "games": [
+      "1.21.2",
+      "1.21.3"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "166e6d90d1a0576422b989dc03c665fcae7dfe9fd6bdacb1bbdafa00d076e6f8bc9aedc0162f38c68eb95d5498ea7e8ea4ad9eae1dbda0ff9e213f054c537f0e",
+    "file": "apple-enchant-1.3.0+1.21.2-datapack.zip",
+    "local_hash_matches": true
+  },
+  {
+    "version": "1.3.0+mc1.21.5-datapack",
+    "id": "Su3P0OsE",
+    "games": [
+      "1.21.5"
+    ],
+    "loaders": [
+      "datapack"
+    ],
+    "sha512": "02210d48007b64d82304b9e8e46d8e0559c8a8f4225a7c882dd6b4ad7be9c0d178f8e485119ad5cb51180439240fa539451fdd92555d2ccd992159e2eac9d44e",
+    "file": "apple-enchant-1.3.0+1.21.5-datapack.zip",
+    "local_hash_matches": true
+  }
+]
