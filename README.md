@@ -12,11 +12,10 @@
 
 ## Contents
 
-[Editions and installation](#editions) · [Enchanting](#enchanting) · [Experience recovery](#recovery) · [Shattered Golden Apple](#item) · [Settings](#settings) · [Advancements](#advancements) · [Migration](#migration) · [Author’s note](#author) · [License and links](#license)
+[Editions and installation](#editions-and-installation) · [Enchanting](#enchanting) · [Experience recovery](#experience-recovery) · [Shattered Golden Apple](#shattered-golden-apple) · [Settings](#settings) · [Advancements](#advancements) · [Migration](#migrating-datapack-items) · [Author’s note](#authors-note) · [License and links](#license-and-links)
 
 Apple Enchant lets you turn experience into enchanted golden apples, then recover experience by processing them. The gameplay values below describe **Fabric mod 1.3.0 for Minecraft 26.3**. Earlier datapack releases have different recipes; consult the release for your Minecraft version.
 
-<a id="editions"></a>
 ## Editions and installation
 
 | | Mod edition | Datapack edition |
@@ -30,7 +29,6 @@ Download from [Modrinth](https://modrinth.com/datapack/apple-enchant/versions). 
 
 The mod includes resource-pack support. Players who accept the pack see the custom apple; players who decline it see an enchanted glistering melon slice. Its gameplay remains the same.
 
-<a id="enchanting"></a>
 ## Enchanting
 
 1. Keep a golden apple in your inventory.
@@ -46,7 +44,6 @@ The result is one enchanted golden apple. Interrupting the ritual resets its pro
   <img src="https://cdn.modrinth.com/data/cached_images/c318b2bce838eb8d403943caad4f51cf51ebb43b.jpeg" alt="aste doing the thing" width="48%">
 </div>
 
-<a id="recovery"></a>
 ## Experience recovery
 
 Process an enchanted golden apple in one of these stations, then collect the result to receive the experience.
@@ -59,7 +56,6 @@ Process an enchanted golden apple in one of these stations, then collect the res
 
 Times assume the normal rate of 20 game ticks per second. Each station can be configured separately. A campfire is not an experience-recovery station in this mod.
 
-<a id="item"></a>
 ## Shattered Golden Apple
 
 The mod registers this item as **`aste:shattered_golden_apple`**. By default it comes from the blast furnace. The screenshot below shows the item in a furnace configured to produce it.
@@ -79,7 +75,6 @@ The mod registers this item as **`aste:shattered_golden_apple`**. By default it 
 
 A datapack cannot register a new item ID. Its special apple uses a vanilla carrier instead. The carrier and component format depend on the datapack release; it is not a separate registered `aste:` item.
 
-<a id="settings"></a>
 ## Settings
 
 OPs can open **`/aste settings`** and select **Apple Enchant**. When installed on its own, the command opens Apple Enchant's menu directly.
@@ -97,7 +92,6 @@ OPs can open **`/aste settings`** and select **Apple Enchant**. When installed o
 
 Menus support English, Simplified Chinese, Traditional Chinese and Japanese, following the player's language.
 
-<a id="advancements"></a>
 ## Advancements
 
 Find Apple Enchant in the shared **golden-carrot advancement tree**:
@@ -106,7 +100,6 @@ Find Apple Enchant in the shared **golden-carrot advancement tree**:
 
 The project entry introduces the mod. **Apple Enchanting** unlocks after a successful ritual. **Take XP Back** unlocks when the player collects the result and experience from an Apple Enchant recovery recipe. It does not require the output to be a Shattered Golden Apple.
 
-<a id="migration"></a>
 ## Migrating datapack items
 
 After switching to the mod edition, select **Migrate datapack item** at the end of the settings menu. This enables persistent migration for the world; it is not limited to the activating player's inventory.
@@ -118,7 +111,6 @@ After switching to the mod edition, select **Migrate datapack item** at the end 
 
 This transfers item identity; it does not make a 26.3 mod JAR compatible with older Minecraft versions.
 
-<a id="author"></a>
 ## Author’s note
 
 I wanted enchanted golden apples to be renewable through something you earn during survival. Experience gives the enchanting ritual a cost, and using the enchanting table keeps the process connected to familiar vanilla mechanics.
@@ -129,7 +121,6 @@ I keep the datapack edition simple and use the mod edition for customization. Fo
 
 — aste
 
-<a id="license"></a>
 ## License and links
 
 **All Rights Reserved.** You may freely include this project in any modpack and share the official download page. Personal modifications are allowed. Other redistribution or public reuse of the code or assets requires permission.
