@@ -10,6 +10,8 @@
 
 </div>
 
+![金のリンゴをエンチャントして、経験値を取り戻す](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
+
 経験値を使って金のリンゴをエンチャントしたり、加工して経験値を取り戻したりできます。初期設定での遊び方を紹介します。
 
 ## 金のリンゴをエンチャントする

@@ -10,6 +10,8 @@
 
 </div>
 
+![Enchant golden apples and take XP back](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
+
 Turn your experience into enchanted golden apples—or process an enchanted apple to get experience back. Here is how it works with the default settings.
 
 ## Enchant a golden apple

@@ -10,6 +10,8 @@
 
 </div>
 
+![附魔金蘋果，取回經驗](https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/apple-enchant-banner.png)
+
 用經驗為金蘋果附魔，也可以加工附魔金蘋果，把經驗取回來。下面介紹預設玩法。
 
 ## 為金蘋果附魔
