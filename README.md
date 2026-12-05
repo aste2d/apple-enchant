@@ -51,7 +51,7 @@ When you successfully disenchant an apple in a furnace, you are left with a new,
 - **Drawback:** Provides **zero healing** to the player.
 
 <div align="center">
-  <img src="https://cdn.modrinth.com/data/cached_images/488212db9c5ec07f6549918f174430335df98656.png" alt="Shattered Golden Apple">
+  <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/shattered-golden-apple-furnace.png" alt="Shattered Golden Apple">
 </div>
 
 ---
