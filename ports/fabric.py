@@ -31,6 +31,13 @@ DEPS={
  '26.3':('0.166.2+26.3','0.18.7+26.3')}
 
 def build(game):
+    if game == '26.4':
+        target = ROOT/'build/fabric'/game
+        shutil.copytree(ROOT/'fabric',target,ignore=shutil.ignore_patterns('build','.gradle'),dirs_exist_ok=True)
+        subprocess.run(['patch','-p1','-i',str(ROOT/'ports/fabric-26.4.patch')],cwd=target,check=True)
+        if os.getenv('APPLE_GENERATE_ONLY') != '1':
+            subprocess.run(['./gradlew','build','--console=plain'],cwd=target,check=True)
+        return
     api,poly=DEPS[game]; old=game.startswith('1.'); fmt=15 if game=='1.20.1' else TARGETS[game]
     target=ROOT/'build/fabric'/game;target.mkdir(parents=True,exist_ok=True)
     if (target/'src').exists():shutil.rmtree(target/'src')
