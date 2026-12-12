@@ -74,7 +74,7 @@ public final class AppleEnchant implements ModInitializer {
         config.setProperty("ritual","true");config.setProperty("xp","1395");config.setProperty("levels","0");config.setProperty("speed","normal");
         for(int i=0;i<3;i++){
             String k=STATIONS.get(i);config.setProperty(k,"true");
-            config.setProperty(k+"_output",List.of("gold_nugget","apple","shattered").get(i));config.setProperty(k+"_time",i==2?"200":"600");config.setProperty(k+"_xp",i==2?"395":"1395");
+            config.setProperty(k+"_output",List.of("gold_nugget","apple","shattered").get(i));config.setProperty(k+"_time",i==2?"4000":"12000");config.setProperty(k+"_xp",i==2?"395":"1395");
         }
         configFile=s.getWorldPath(LevelResource.ROOT).resolve("aste-apple.properties");
         pack=s.getWorldPath(LevelResource.DATAPACK_DIR).resolve("aste-apple-recipes");

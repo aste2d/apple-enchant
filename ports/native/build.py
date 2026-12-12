@@ -77,7 +77,7 @@ def build(game,loader):
     (out/'apple.native.mixins.json').write_text(json.dumps(dict(required=True,minVersion='0.8',package='uk.aste.apple.mixin',compatibilityLevel=('JAVA_17' if forge and game=='1.20.6' else 'JAVA_21'),mixins=sorted(mixins),injectors={'defaultRequire':1})))
     meta=out/'META-INF';meta.mkdir(exist_ok=True)
     (meta/'MANIFEST.MF').write_bytes(b'Manifest-Version: 1.0\r\nMixinConfigs: apple.native.mixins.json\r\n\r\n')
-    toml=f'modLoader="javafml"\nloaderVersion="[1,)"\nlicense="All Rights Reserved"\n[[mods]]\nmodId="apple_enchant"\nversion="1.3.1+{game}"\ndisplayName="Apple Enchant"\nauthors="aste"\nlogoFile="apple-enchant.png"\n'
+    toml=f'modLoader="javafml"\nloaderVersion="[1,)"\nlicense="All Rights Reserved"\n[[mods]]\nmodId="apple_enchant"\nversion="1.3.4+{game}"\ndisplayName="Apple Enchant"\nauthors="aste"\nlogoFile="apple-enchant.png"\n'
     toml+=('displayTest="IGNORE_SERVER_VERSION"\n' if forge else '[[mixins]]\nconfig="apple.native.mixins.json"\n')
     toml+=f'[[dependencies.apple_enchant]]\nmodId="minecraft"\n'+('mandatory=true\n' if forge else 'type="required"\n')+f'versionRange="[{game}]"\nordering="NONE"\nside="SERVER"\n'
     (meta/('mods.toml' if forge else 'neoforge.mods.toml')).write_text(toml)
@@ -88,7 +88,7 @@ def build(game,loader):
     cp=list((LAB/('quilt-'+game)/'libraries/com/google/code/gson/gson').glob('*/*.jar'))+patched+named+([] if legacy else [vanilla])+libs+list((LAB/('quilt-'+game)/'libraries').rglob('*.jar'))
     javac=str(Path(os.getenv('APPLE_JAVA25_HOME','/Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home'))/'bin/javac')
     subprocess.run([javac,'-proc:none','--release','21' if legacy else '25','-cp',os.pathsep.join(map(str,cp)),'-d',str(out),*map(str,src.rglob('*.java'))],check=True)
-    dest=ROOT/'build/releases'/f'apple-enchant-1.3.1+{game}-{loader}.jar'
+    dest=ROOT/'build/releases'/f'apple-enchant-1.3.4+{game}-{loader}.jar'
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(out.rglob('*')):
             if p.is_file():z.write(p,p.relative_to(out))

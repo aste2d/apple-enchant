@@ -29,9 +29,9 @@ Cook an enchanted golden apple, then **take the result out** to collect the expe
 
 | Use | You get | Time | XP returned |
 | --- | --- | --- | --- |
-| Furnace | Gold nugget | 30 seconds | 1,395 |
-| Smoker | Apple | 30 seconds | 1,395 |
-| Blast furnace | Shattered Golden Apple | 10 seconds | 395 |
+| Furnace | Gold nugget | 600 seconds | 1,395 |
+| Smoker | Apple | 600 seconds | 1,395 |
+| Blast furnace | Shattered Golden Apple | 200 seconds | 395 |
 
 <div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="Furnace" width="620">
@@ -82,6 +82,7 @@ These details describe the 1.3.x gameplay. **1.3.3** adds full Fabric / Quilt an
 | --- | --- |
 | Full Fabric / Quilt mod | 1.20.1, 1.20.5–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
 | Full NeoForge mod | 1.20.5–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
+| Fabric mod and standalone datapack | 26.4 |
 | Full Forge mod | Same as Fabric / Quilt, except 1.20.5 and 1.21.2 (no official Forge release) |
 | Standalone datapack | 1.20.5–1.21.11, 26.1 / 26.1.1 / 26.1.2, 26.2, 26.3 |
 
@@ -117,7 +118,7 @@ OPs can open **`/aste settings`** and select **Apple Enchant**. When installed o
 
 Menus support English, Simplified Chinese, Traditional Chinese and Japanese, following the player's language.
 
-Cooking times above assume 20 game ticks per second: 600 ticks for the furnace and smoker, 200 for the blast furnace. A campfire does not return XP in this mod.
+Cooking times above assume 20 game ticks per second: 12,000 ticks for the furnace and smoker, 4,000 for the blast furnace. A campfire does not return XP in this mod.
 
 ### Item details
 

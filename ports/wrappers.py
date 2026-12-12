@@ -7,17 +7,17 @@ from datapack import ROOT, TARGETS, _build
 
 def _build_wrapper(game):
     _build(game)
-    src=ROOT/'build/releases'/f'apple-enchant-1.3.0+{game}-datapack.zip'
-    dest=src.with_name(f'apple-enchant-1.3.0+{game}-datapack-mod.jar')
+    src=ROOT/'build/releases'/f'apple-enchant-1.3.4+{game}-datapack.zip'
+    dest=src.with_name(f'apple-enchant-1.3.4+{game}-datapack-mod.jar')
     description='Fixed-rule datapack edition. Enchant golden apples and recover experience. No custom settings menu or resource pack.'
-    meta={'schemaVersion':1,'id':'mr_apple_enchant','version':'1.3.0+'+game,
+    meta={'schemaVersion':1,'id':'mr_apple_enchant','version':'1.3.4+'+game,
           'name':'Apple Enchant','description':description,'authors':['aste','KituneFox'],
           'license':'LicenseRef-All-Rights-Reserved','icon':'pack.png','environment':'server',
           'contact':{'homepage':'https://modrinth.com/datapack/apple-enchant'},
           'depends':{'minecraft':game,'fabric-resource-loader-v0':'*'},
           'breaks':{'apple_enchant':'*'}}
     quilt={'schema_version':1,'quilt_loader':{'group':'uk.aste','id':'mr_apple_enchant',
-       'version':'1.3.0+'+game,'metadata':{'name':'Apple Enchant','description':description,
+       'version':'1.3.4+'+game,'metadata':{'name':'Apple Enchant','description':description,
        'contributors':{'aste':'Author','KituneFox':'Original contributor'},'icon':'pack.png',
        'license':'LicenseRef-All-Rights-Reserved'},'intermediate_mappings':'net.fabricmc:intermediary',
        'depends':[{'id':'minecraft','versions':game},{'id':'quilt_resource_loader','versions':'*','unless':'fabric-resource-loader-v0'}]}}
@@ -32,7 +32,7 @@ license = "LicenseRef-All-Rights-Reserved"
 showAsResourcePack = false
 [[mods]]
 modId = "mr_apple_enchant"
-version = "1.3.0+{game}"
+version = "1.3.4+{game}"
 displayName = "Apple Enchant"
 description = "{description}"
 logoFile = "pack.png"

@@ -29,9 +29,9 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 
 | 使用設備 | 獲得物品 | 等待時間 | 取回經驗 |
 | --- | --- | --- | --- |
-| 熔爐 | 金粒 | 30 秒 | 1,395 點 |
-| 煙燻爐 | 蘋果 | 30 秒 | 1,395 點 |
-| 高爐 | 破碎金蘋果 | 10 秒 | 395 點 |
+| 熔爐 | 金粒 | 600 秒 | 1,395 點 |
+| 煙燻爐 | 蘋果 | 600 秒 | 1,395 點 |
+| 高爐 | 破碎金蘋果 | 200 秒 | 395 點 |
 
 <div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="熔爐" width="620">
@@ -82,6 +82,7 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 | --- | --- |
 | 完整 Fabric / Quilt 模組 | 1.20.1, 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 | 完整 NeoForge 模組 | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| Fabric 模組和獨立資料包 | 26.4 |
 | 完整 Forge 模組 | 同 Fabric / Quilt，但不含 1.20.5 和 1.21.2（Forge 官方未發布對應版本） |
 | 獨立資料包 | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 
@@ -117,7 +118,7 @@ OP 輸入 **`/aste settings`**，點選 **Apple Enchant**。單獨安裝本模�
 
 選單支援英文、簡體中文、繁體中文和日文，跟隨玩家的語言設定。
 
-上方時間按每秒 20 遊戲刻計算：熔爐與煙燻爐為 600 刻，高爐為 200 刻。營火不提供本模組的經驗回收。
+上方時間按每秒 20 遊戲刻計算：熔爐與煙燻爐為 12,000 刻，高爐為 4,000 刻。營火不提供本模組的經驗回收。
 
 ### 物品詳細資料
 

@@ -107,7 +107,7 @@ abstract class AppleBrewingMixin {
         data=transform(json.loads(p.read_text()),fmt)
         if old and 'compatibilityLevel' in data:data['compatibilityLevel']='JAVA_21'
         if p.name=='fabric.mod.json':
-            data['version']='1.3.0+'+game
+            data['version']='1.3.4+'+game
             data['depends'].update(minecraft=game,java='>=21' if old else '>=25',fabricloader='>=0.19.5')
             for key in ['polymer-core','polymer-resource-pack','polymer-autohost']:data['depends'][key]='>='+poly
         if p.name=='root.json' and fmt<71 and 'display' in data:

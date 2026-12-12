@@ -57,7 +57,7 @@ def _build(game):
     shutil.copytree(ROOT/'datapack/template',dest)
     shutil.copy(ROOT/'pack.png',dest/'pack.png')
     shutil.copy(ROOT/'LICENSE',dest/'LICENSE')
-    pack={'description':'Apple Enchant 1.3.0 · Datapack edition'}
+    pack={'description':'Apple Enchant 1.3.4 · Datapack edition'}
     if fmt>=88: pack.update(min_format=fmt,max_format=[fmt,1])
     else: pack['pack_format']=fmt
     (dest/'pack.mcmeta').write_text(json.dumps({'pack':pack},indent=2)+'\n')
@@ -94,7 +94,7 @@ def _build(game):
                 if folder.exists():folder.rename(folder.with_name(singular+'s'))
             folder=namespace/'tags/function'
             if folder.exists():folder.rename(folder.with_name('functions'))
-    release=ROOT/'build/releases'/f'apple-enchant-1.3.0+{game}-datapack.zip'
+    release=ROOT/'build/releases'/f'apple-enchant-1.3.4+{game}-datapack.zip'
     release.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(release,'w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(dest.rglob('*')):

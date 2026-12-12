@@ -53,7 +53,7 @@ loaderVersion="[47,)"
 license="All Rights Reserved"
 [[mods]]
 modId="apple_enchant"
-version="1.3.3+1.20.1"
+version="1.3.4+1.20.1"
 displayName="Apple Enchant"
 authors="aste"
 logoFile="apple-enchant.png"
@@ -73,7 +73,7 @@ side="SERVER"
  id 'org.spongepowered.mixin' version '0.7-SNAPSHOT'
 }
 group='uk.aste'
-version='1.3.3+1.20.1-forge'
+version='1.3.4+1.20.1-forge'
 java { toolchain.languageVersion = JavaLanguageVersion.of(17) }
 tasks.withType(JavaCompile).configureEach { options.release=17 }
 minecraft { mappings channel: 'official', version: '1.20.1' }
@@ -93,4 +93,4 @@ if __name__=='__main__':
  w=prepare()
  gradle=next((Path.home()/'.gradle/wrapper/dists/gradle-8.14.3-bin').glob('*/gradle-8.14.3/bin/gradle'))
  subprocess.run([str(gradle),'build','--no-daemon','--max-workers=2','--console=plain'],cwd=w,check=True)
- shutil.copy2(w/'build/libs/apple-enchant-1.3.3+1.20.1-forge.jar',ROOT/'build/releases/apple-enchant-1.3.3+1.20.1-forge.jar')
+ shutil.copy2(w/'build/libs/apple-enchant-1.3.4+1.20.1-forge.jar',ROOT/'build/releases/apple-enchant-1.3.4+1.20.1-forge.jar')

@@ -29,9 +29,9 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 
 | 使う設備 | 手に入るもの | 時間 | 回収できる経験値 |
 | --- | --- | --- | --- |
-| かまど | 金塊 | 30 秒 | 1,395 |
-| 燻製器 | リンゴ | 30 秒 | 1,395 |
-| 溶鉱炉 | 砕けた金のリンゴ | 10 秒 | 395 |
+| かまど | 金塊 | 600 秒 | 1,395 |
+| 燻製器 | リンゴ | 600 秒 | 1,395 |
+| 溶鉱炉 | 砕けた金のリンゴ | 200 秒 | 395 |
 
 <div align="left">
   <img src="https://raw.githubusercontent.com/aste2d/apple-enchant/main/docs/images/xp-recovery-furnace.png" alt="かまど" width="620">
@@ -82,6 +82,7 @@ Read in other languages: [English](https://github.com/aste2d/apple-enchant/blob/
 | --- | --- |
 | 完全版 Fabric / Quilt MOD | 1.20.1, 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 | 完全版 NeoForge MOD | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
+| Fabric MOD と単独データパック | 26.4 |
 | 完全版 Forge MOD | Fabric / Quilt と同じ。ただし 1.20.5 と 1.21.2 は公式 Forge がないため対象外 |
 | 単独データパック | 1.20.5–1.21.11、26.1 / 26.1.1 / 26.1.2、26.2、26.3 |
 
@@ -117,7 +118,7 @@ OP は **`/aste settings`** を実行し、**Apple Enchant** を選択します�
 
 メニューはプレイヤーの言語設定に合わせて、英語、簡体字中国語、繁体字中国語、日本語で表示されます。
 
-上記の時間は毎秒 20 ティックを基準としています。かまど・燻製器は 600 ティック、溶鉱炉は 200 ティックです。焚き火では、この MOD の経験値を回収できません。
+上記の時間は毎秒 20 ティックを基準としています。かまど・燻製器は 12,000 ティック、溶鉱炉は 4,000 ティックです。焚き火では、この MOD の経験値を回収できません。
 
 ### アイテムの詳細
 

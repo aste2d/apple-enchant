@@ -5,8 +5,8 @@ index 6f3d221..72077e0 100644
 @@ -1,17 +1,17 @@
  plugins { id 'net.fabricmc.fabric-loom' version '1.19.7' }
  group = 'uk.aste'
--version = '1.3.0+26.3'
-+version = '1.3.0+26.4'
+-version = '1.3.4+26.3'
++version = '1.3.4+26.4'
  
  repositories { maven { url 'https://maven.nucleoid.xyz' } }
  
@@ -74,8 +74,8 @@ index cb3db73..e682eec 100644
  {
    "schemaVersion": 1,
    "id": "apple_enchant",
--  "version": "1.3.0+26.3",
-+  "version": "1.3.0+26.4",
+-  "version": "1.3.4+26.3",
++  "version": "1.3.4+26.4",
    "name": "Apple Enchant",
    "environment": "server",
    "entrypoints": {
